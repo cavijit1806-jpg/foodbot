@@ -1,0 +1,100 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - deny
+  - affirm
+  - bot_challenge
+  - ask_food_suggestion
+  - provide_meal_type
+  - provide_location
+  - provide_diet
+  - out_of_scope
+
+entities:
+  - state
+  - diet
+
+slots:
+  state:
+    type: text
+    influence_conversation: false
+    mappings:
+      - type: from_entity
+        entity: state
+
+  state_candidate:
+    type: text
+    influence_conversation: false
+    mappings:
+      - type: custom
+        action: action_llm_fallback
+
+  meal_type:
+    type: text
+    influence_conversation: false
+    mappings:
+      - type: custom
+        action: action_llm_fallback
+      - type: custom
+        action: action_suggest_food
+
+  diet:
+    type: text
+    influence_conversation: false
+    mappings:
+      - type: from_entity
+        entity: diet
+
+  already_shown:
+    type: list
+    influence_conversation: false
+    mappings:
+      - type: custom
+        action: action_llm_fallback
+      - type: custom
+        action: action_suggest_food
+
+  want_other:
+    type: bool
+    influence_conversation: false
+    mappings:
+      - type: custom
+        action: action_llm_fallback
+      - type: custom
+        action: action_suggest_food
+
+responses:
+  utter_greet:
+    - text: "Hi 👋 I can suggest Indian food based on your state, meal, and diet."
+
+  utter_goodbye:
+    - text: "Bye 👋 Take care!"
+
+  utter_bot_challenge:
+    - text: "I’m an AI food assistant built using Rasa."
+
+  utter_ask_meal_type:
+    - text: "Tell me the meal — breakfast, lunch, snacks, dinner or dessert."
+
+  utter_ask_state:
+    - text: "Which Indian state should I suggest food from?"
+
+  utter_out_of_scope:
+    - text: >
+        I can help only with Indian food and nutrition 🍽️
+        Try asking:
+        "veg dinner in Odisha"
+        "snacks in Kerala"
+        "breakfast in Punjab"
+
+actions:
+  - action_suggest_food
+  - action_llm_fallback
+  
+  - action_reset_food_context
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

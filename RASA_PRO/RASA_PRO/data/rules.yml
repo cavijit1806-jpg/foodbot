@@ -1,0 +1,72 @@
+version: "3.1"
+
+rules:
+
+# ─────────────────────
+# BASIC CONVERSATION
+# ─────────────────────
+
+- rule: Greet user
+  steps:
+    - intent: greet
+    - action: utter_greet
+
+- rule: Say goodbye
+  steps:
+    - intent: goodbye
+    - action: utter_goodbye
+
+- rule: Bot identity
+  steps:
+    - intent: bot_challenge
+    - action: utter_bot_challenge
+
+
+# ─────────────────────
+# FOOD FLOW (SINGLE BRAIN)
+# ─────────────────────
+
+- rule: Food suggestion intent
+  steps:
+    - intent: ask_food_suggestion
+    - action: action_llm_fallback
+
+- rule: Meal provided
+  steps:
+    - intent: provide_meal_type
+    - action: action_llm_fallback
+
+- rule: Location provided
+  steps:
+    - intent: provide_location
+    - action: action_llm_fallback
+
+- rule: Diet provided
+  steps:
+    - intent: provide_diet
+    - action: action_llm_fallback
+
+
+# ─────────────────────
+# STATE CONFIRMATION FLOW
+# ─────────────────────
+
+
+- rule: Accept suggested state
+  steps:
+    - intent: affirm
+    - action: action_llm_fallback
+
+- rule: Reject suggested state
+  steps:
+    - intent: deny
+    - action: action_llm_fallback
+
+# ─────────────────────
+# OUT OF SCOPE
+# ─────────────────────
+
+- rule: Handle out of scope
+  steps:
+    - intent: out_of_scope
+    - action: utter_out_of_scope

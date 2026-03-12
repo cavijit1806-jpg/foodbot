@@ -1,0 +1,185 @@
+version: "3.1"
+
+nlu:
+
+# ─────────────────────
+# BASIC CONVERSATION
+# ─────────────────────
+
+- intent: greet
+  examples: |
+    - hi
+    - hello
+    - hey
+    - hlo
+    - good morning
+    - good evening
+
+- intent: goodbye
+  examples: |
+    - bye
+    - goodbye
+    - see you
+    - bye bye
+    - exit
+
+- intent: deny
+  examples: |
+    - no
+    - stop
+    - cancel
+    - reset
+    - start over
+
+- intent: bot_challenge
+  examples: |
+    - are you a bot
+    - who are you
+    - what are you
+    - are you human
+
+# ─────────────────────
+# FOOD INTENT (GENERIC)
+# ─────────────────────
+
+- intent: ask_food_suggestion
+  examples: |
+    - suggest food
+    - suggest some food
+    - food suggestion
+    - recommend food
+    - what should I eat
+    - what can I eat today
+    - give food suggestion
+    - suggest something healthy
+    - anything else
+    - any other food
+    - other options
+    - show me something else
+    - what else do you have
+    - different food
+
+# ─────────────────────
+# MEAL TYPE
+# ─────────────────────
+
+- intent: provide_meal_type
+  examples: |
+    - breakfast
+    - bf
+    - morning food
+    - lunch
+    - lunch ideas
+    - dinner
+    - dinner food
+    - snacks
+    - evening snacks
+    - dessert
+    - sweets
+
+# ─────────────────────
+# DIET (VEG / NON-VEG)
+# ─────────────────────
+
+- intent: provide_diet
+  examples: |
+    - veg
+    - vegetarian
+    - pure veg
+    - plant based
+    - non veg
+    - non vegetarian
+    - chicken
+    - fish
+    - mutton
+    - egg
+
+# ─────────────────────
+# LOCATION (ALL STATES YOU SUPPORT)
+# ─────────────────────
+
+- intent: provide_location
+  examples: |
+    - I am in [Odisha](state)
+    - from [West Bengal](state)
+    - living in [Punjab](state)
+    - currently in [Kerala](state)
+    - I live in [Tamil Nadu](state)
+    - from [Maharashtra](state)
+    - I am in [Gujarat](state)
+    - from [Rajasthan](state)
+    - [Assam](state)
+    - [Bihar](state)
+    - [Goa](state)
+    - [Karnataka](state)
+    - [Telangana](state)
+    - [Andhra Pradesh](state)
+    - [Uttar Pradesh](state)
+    - [Uttarakhand](state)
+    - [Chhattisgarh](state)
+    - [Haryana](state)
+    - [Madhya Pradesh](state)
+    - [Jammu & Kashmir](state)
+    - [Delhi](state)
+    - [Tripura](state)
+    - [Manipur](state)
+    - [Nagaland](state)
+
+- lookup: state
+  examples: |
+    - Odisha
+    - West Bengal
+    - Punjab
+    - Kerala
+    - Tamil Nadu
+    - Maharashtra
+    - Gujarat
+    - Rajasthan
+    - Assam
+    - Bihar
+    - Goa
+    - Karnataka
+    - Telangana
+    - Andhra Pradesh
+    - Uttar Pradesh
+    - Uttarakhand
+    - Chhattisgarh
+    - Haryana
+    - Madhya Pradesh
+    - Jammu & Kashmir
+    - Delhi
+    - Tripura
+    - Manipur
+    - Nagaland
+
+# ─────────────────────
+# OUT OF SCOPE
+# ─────────────────────
+
+- intent: out_of_scope
+  examples: |
+    - suggest me car info
+    - tell me about bikes
+    - who is the prime minister
+    - book a flight
+    - write python code
+    - what is bitcoin
+    - explain AI
+    - random text asdfghj
+    - nonsense text
+
+- intent: affirm
+  examples: |
+    - yes
+    - yeah
+    - correct
+    - right
+    - yup
+    - exactly
+
+- intent: deny
+  examples: |
+    - no
+    - nope
+    - wrong
+    - not that

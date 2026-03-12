@@ -1,0 +1,624 @@
+{
+  "hummus, commercial": {
+    "protein": 7.35,
+    "calories": 229,
+    "fiber": 5.4,
+    "fat": 17.1,
+    "carbs": 14.9
+  },
+  "tomatoes, grape, raw": {
+    "fat": 0.63,
+    "fiber": 2.1,
+    "protein": 0.83,
+    "carbs": 5.51,
+    "calories": 113
+  },
+  "beans, snap, green, canned, regular pack, drained solids": {
+    "fat": 0.39,
+    "carbs": 4.11,
+    "calories": 86.0,
+    "protein": 1.04
+  },
+  "frankfurter, beef, unheated": {
+    "fat": 28.0,
+    "carbs": 2.89,
+    "calories": 1310.0,
+    "protein": 11.7
+  },
+  "nuts, almonds, dry roasted, with salt added": {
+    "fat": 57.8,
+    "carbs": 16.2,
+    "calories": 2590.0,
+    "protein": 20.4,
+    "fiber": 11.0
+  },
+  "kale, raw": {
+    "protein": 2.92,
+    "calories": 35.0,
+    "fiber": 4.1,
+    "fat": 1.49,
+    "carbs": 4.42
+  },
+  "egg, whole, raw, frozen, pasteurized": {
+    "calories": 150,
+    "protein": 12.3,
+    "fat": 10.3,
+    "carbs": 0.91
+  },
+  "egg, white, raw, frozen, pasteurized": {
+    "fat": 0.16,
+    "carbs": 0.74,
+    "calories": 201,
+    "protein": 10.1
+  },
+  "egg, white, dried": {
+    "calories": 376,
+    "protein": 79.9,
+    "fat": 0.65,
+    "carbs": 6.02
+  },
+  "onion rings, breaded, par fried, frozen, prepared, heated in oven": {
+    "fat": 14.4,
+    "carbs": 36.3,
+    "calories": 1210.0,
+    "fiber": 2.4,
+    "protein": 4.52
+  },
+  "pickles, cucumber, dill or kosher dill": {
+    "calories": 12.0,
+    "fat": 0.43,
+    "carbs": 1.99,
+    "protein": 0.48,
+    "fiber": 1.0
+  },
+  "cheese, parmesan, grated": {
+    "fat": 28.0,
+    "carbs": 12.4,
+    "calories": 1760.0,
+    "protein": 29.6
+  },
+  "cheese, pasteurized process, american, vitamin d fortified": {
+    "protein": 18.0,
+    "calories": 366,
+    "fat": 30.6,
+    "carbs": 5.27
+  },
+  "grapefruit juice, white, canned or bottled, unsweetened": {
+    "protein": 0.55,
+    "calories": 37.0,
+    "fiber": 0.2,
+    "fat": 0.7,
+    "carbs": 7.59
+  },
+  "peaches, yellow, raw": {
+    "carbs": 10.1,
+    "calories": 174,
+    "fiber": 1.5,
+    "protein": 0.91,
+    "fat": 0.27
+  },
+  "seeds, sunflower seed kernels, dry roasted, with salt added": {
+    "fiber": 10.3,
+    "fat": 56.1,
+    "carbs": 17.1,
+    "calories": 2560.0,
+    "protein": 21.0
+  },
+  "bread, white, commercially prepared": {
+    "fiber": 2.3,
+    "fat": 3.59,
+    "carbs": 49.2,
+    "calories": 1130.0,
+    "protein": 9.43
+  },
+  "kale, frozen, cooked, boiled, drained, without salt": {
+    "fat": 1.21,
+    "carbs": 5.3,
+    "calories": 151,
+    "protein": 2.94
+  },
+  "mustard, prepared, yellow": {
+    "protein": 4.25,
+    "calories": 61.0,
+    "fiber": 4.3,
+    "fat": 3.38,
+    "carbs": 5.3
+  },
+  "kiwifruit, green, raw": {
+    "fat": 0.44,
+    "fiber": 3.0,
+    "protein": 1.06,
+    "carbs": 14.0,
+    "calories": 241
+  },
+  "nectarines, raw": {
+    "calories": 39.0,
+    "carbs": 9.18,
+    "fat": 0.28,
+    "fiber": 1.5,
+    "protein": 1.06
+  },
+  "cheese, cheddar": {
+    "carbs": 2.44,
+    "calories": 1710.0,
+    "protein": 23.3,
+    "fat": 34.0
+  },
+  "cheese, cottage, lowfat, 2% milkfat": {
+    "fat": 2.3,
+    "carbs": 4.31,
+    "calories": 352,
+    "protein": 11.0
+  },
+  "cheese, mozzarella, low moisture, part-skim": {
+    "calories": 298,
+    "protein": 23.7,
+    "fat": 20.4,
+    "carbs": 4.44
+  },
+  "egg, whole, dried": {
+    "protein": 48.1,
+    "fat": 39.8,
+    "carbs": 1.87,
+    "calories": 575
+  },
+  "egg, yolk, raw, frozen, pasteurized": {
+    "fat": 25.1,
+    "carbs": 0.59,
+    "protein": 15.6,
+    "calories": 1240.0
+  },
+  "egg, yolk, dried": {
+    "fat": 55.5,
+    "carbs": 1.07,
+    "protein": 34.2,
+    "calories": 2740.0
+  },
+  "yogurt, greek, plain, nonfat": {
+    "protein": 10.3,
+    "calories": 61.0,
+    "fat": 0.37,
+    "carbs": 3.64
+  },
+  "yogurt, greek, strawberry, nonfat": {
+    "fat": 0.15,
+    "carbs": 12.2,
+    "calories": 347,
+    "protein": 8.06,
+    "fiber": 0.6
+  },
+  "oil, coconut": {
+    "protein": 0.0,
+    "calories": 833,
+    "fat": 99.1,
+    "carbs": 0.84
+  },
+  "chicken, broilers or fryers, drumstick, meat only, cooked, braised": {
+    "protein": 23.9,
+    "calories": 156,
+    "fat": 5.95,
+    "carbs": 0.0
+  },
+  "chicken, broiler or fryers, breast, skinless, boneless, meat only, cooked, braised": {
+    "fat": 3.24,
+    "carbs": 0.0,
+    "calories": 695,
+    "protein": 32.1
+  },
+  "sauce, pasta, spaghetti/marinara, ready-to-serve": {
+    "fiber": 1.8,
+    "fat": 1.48,
+    "carbs": 8.05,
+    "calories": 186,
+    "protein": 1.41
+  },
+  "ham, sliced, pre-packaged, deli meat (96%fat free, water added)": {
+    "calories": 106,
+    "protein": 16.7,
+    "fat": 3.73,
+    "carbs": 0.27
+  },
+  "olives, green, manzanilla, stuffed with pimiento": {
+    "fat": 12.9,
+    "fiber": 4.0,
+    "protein": 1.15,
+    "carbs": 4.96,
+    "calories": 543
+  },
+  "cookies, oatmeal, soft, with raisins": {
+    "fat": 14.3,
+    "fiber": 3.3,
+    "protein": 5.79,
+    "carbs": 69.6,
+    "calories": 1800.0
+  },
+  "tomatoes, canned, red, ripe, diced": {
+    "fat": 0.5,
+    "protein": 0.84,
+    "carbs": 3.32,
+    "calories": 76.0
+  },
+  "fish, haddock, raw": {
+    "fat": 0.45,
+    "calories": 308,
+    "protein": 16.3,
+    "carbs": 0.0
+  },
+  "fish, pollock, raw": {
+    "calories": 235,
+    "fat": 0.41,
+    "protein": 12.3,
+    "carbs": 0.0
+  },
+  "fish, tuna, light, canned in water, drained solids": {
+    "fat": 0.94,
+    "calories": 376,
+    "protein": 19.0,
+    "carbs": 0.08
+  },
+  "restaurant, chinese, fried rice, without meat": {
+    "fat": 3.19,
+    "carbs": 32.5,
+    "calories": 729,
+    "protein": 3.84
+  },
+  "restaurant, latino, tamale, pork": {
+    "protein": 7.38,
+    "calories": 174,
+    "fiber": 2.4,
+    "fat": 9.04,
+    "carbs": 15.8
+  },
+  "restaurant, latino, pupusas con frijoles (pupusas, bean)": {
+    "protein": 5.59,
+    "calories": 229,
+    "fiber": 5.8,
+    "fat": 9.01,
+    "carbs": 31.5
+  },
+  "bread, whole-wheat, commercially prepared": {
+    "fat": 3.55,
+    "carbs": 43.1,
+    "calories": 1060.0,
+    "protein": 12.3,
+    "fiber": 6.0
+  },
+  "beef, loin, tenderloin roast, separable lean only, boneless, trimmed to 0\" fat, select, cooked, roasted": {
+    "fat": 6.36,
+    "carbs": 0.0,
+    "calories": 735,
+    "protein": 27.7
+  },
+  "beef, loin, top loin steak, boneless, lip-on, separable lean only, trimmed to 1/8\" fat, choice, raw": {
+    "fat": 6.39,
+    "carbs": 0.0,
+    "calories": 648,
+    "protein": 22.8
+  },
+  "beef, round, eye of round roast, boneless, separable lean only, trimmed to 0\" fat, select, raw": {
+    "protein": 23.4,
+    "calories": 122,
+    "fat": 2.48,
+    "carbs": 0.0
+  },
+  "beef, round, top round roast, boneless, separable lean only, trimmed to 0\" fat, select, raw": {
+    "fat": 2.41,
+    "carbs": 0.0,
+    "calories": 514,
+    "protein": 23.7
+  },
+  "beef, short loin, porterhouse steak, separable lean only, trimmed to 1/8\" fat, select, raw": {
+    "fat": 5.32,
+    "calories": 606,
+    "protein": 22.7,
+    "carbs": 0.0
+  },
+  "beef, short loin, t-bone steak, bone-in, separable lean only, trimmed to 1/8\" fat, choice, cooked, grilled": {
+    "protein": 27.3,
+    "calories": 219,
+    "fat": 11.4,
+    "carbs": 0.0
+  },
+  "carrots, frozen, unprepared": {
+    "fat": 0.47,
+    "fiber": 3.2,
+    "protein": 0.81,
+    "carbs": 7.92,
+    "calories": 153
+  },
+  "cheese, dry white, queso seco": {
+    "protein": 24.5,
+    "calories": 326,
+    "fat": 24.3,
+    "carbs": 2.07
+  },
+  "cheese, ricotta, whole milk": {
+    "protein": 7.81,
+    "calories": 157,
+    "fat": 11.0,
+    "carbs": 6.86
+  },
+  "cheese, swiss": {
+    "fat": 31.0,
+    "carbs": 1.44,
+    "calories": 1640.0,
+    "protein": 27.0
+  },
+  "figs, dried, uncooked": {
+    "calories": 249,
+    "carbs": 63.9,
+    "protein": 3.3,
+    "fiber": 9.8,
+    "fat": 0.92
+  },
+  "lettuce, cos or romaine, raw": {
+    "carbs": 3.24,
+    "calories": 70.0,
+    "fat": 0.26,
+    "fiber": 1.8,
+    "protein": 1.24
+  },
+  "melons, cantaloupe, raw": {
+    "carbs": 8.16,
+    "calories": 141,
+    "fiber": 0.8,
+    "protein": 0.82,
+    "fat": 0.18
+  },
+  "oranges, raw, navels": {
+    "fiber": 2.0,
+    "protein": 0.91,
+    "fat": 0.15,
+    "carbs": 11.8,
+    "calories": 196
+  },
+  "milk, lowfat, fluid, 1% milkfat, with added vitamin a and vitamin d": {
+    "protein": 3.38,
+    "fat": 0.95,
+    "calories": 43.0,
+    "carbs": 5.18
+  },
+  "pears, raw, bartlett": {
+    "protein": 0.38,
+    "calories": 57.0,
+    "fiber": 3.1,
+    "fat": 0.16,
+    "carbs": 15.1
+  },
+  "restaurant, chinese, sweet and sour pork": {
+    "protein": 8.88,
+    "calories": 260,
+    "fiber": 1.0,
+    "fat": 13.6,
+    "carbs": 25.5
+  },
+  "milk, nonfat, fluid, with added vitamin a and vitamin d (fat free or skim)": {
+    "fat": 0.08,
+    "protein": 3.43,
+    "carbs": 4.92,
+    "calories": 144
+  },
+  "sauce, salsa, ready-to-serve": {
+    "calories": 29.0,
+    "protein": 1.44,
+    "carbs": 6.74,
+    "fat": 0.19,
+    "fiber": 1.8
+  },
+  "milk, reduced fat, fluid, 2% milkfat, with added vitamin a and vitamin d": {
+    "protein": 3.36,
+    "calories": 50.0,
+    "carbs": 4.9,
+    "fat": 1.9
+  },
+  "sausage, breakfast sausage, beef, pre-cooked, unprepared": {
+    "fat": 28.7,
+    "carbs": 3.37,
+    "calories": 1370.0,
+    "protein": 13.3
+  },
+  "sausage, italian, pork, mild, cooked, pan-fried": {
+    "fat": 26.2,
+    "carbs": 2.15,
+    "calories": 1350.0,
+    "protein": 18.2
+  },
+  "sausage, pork, chorizo, link or ground, cooked, pan-fried": {
+    "fat": 28.1,
+    "protein": 19.3,
+    "carbs": 2.63,
+    "calories": 1450.0
+  },
+  "milk, whole, 3.25% milkfat, with added vitamin d": {
+    "fat": 3.2,
+    "carbs": 4.63,
+    "calories": 251,
+    "protein": 3.27
+  },
+  "sausage, turkey, breakfast links, mild, raw": {
+    "protein": 16.7,
+    "calories": 169,
+    "fat": 10.4,
+    "carbs": 0.93
+  },
+  "sugars, granulated": {
+    "calories": 385,
+    "protein": 0.0,
+    "fat": 0.32,
+    "carbs": 99.6
+  },
+  "turkey, ground, 93% lean, 7% fat, pan-broiled crumbles": {
+    "fat": 11.6,
+    "protein": 27.1,
+    "carbs": 0.0,
+    "calories": 922
+  },
+  "ham, sliced, restaurant": {
+    "fat": 3.68,
+    "protein": 19.6,
+    "carbs": 2.36,
+    "calories": 507
+  },
+  "cheese, american, restaurant": {
+    "fat": 31.1,
+    "protein": 17.5,
+    "carbs": 6.35,
+    "calories": 1570.0
+  },
+  "broccoli, raw": {
+    "calories": 31.0,
+    "carbs": 6.27,
+    "fat": 0.34,
+    "protein": 2.57,
+    "fiber": 2.4
+  },
+  "ketchup, restaurant": {
+    "fat": 0.55,
+    "protein": 1.11,
+    "carbs": 26.8,
+    "calories": 488
+  },
+  "eggs, grade a, large, egg white": {
+    "protein": 10.7,
+    "fat": 0.0,
+    "calories": 55.0,
+    "carbs": 2.36
+  },
+  "eggs, grade a, large, egg yolk": {
+    "fat": 28.8,
+    "protein": 16.2,
+    "carbs": 1.02,
+    "calories": 1400.0
+  },
+  "eggs, grade a, large, egg whole": {
+    "calories": 617,
+    "protein": 12.4,
+    "fat": 9.96,
+    "carbs": 0.96,
+    "fiber": 0.0
+  },
+  "pork, cured, bacon, cooked, restaurant": {
+    "fat": 36.5,
+    "protein": 40.9,
+    "carbs": 2.1,
+    "calories": 2090.0
+  },
+  "flour, wheat, all-purpose, enriched, bleached": {
+    "calories": 366,
+    "protein": 10.9,
+    "fat": 1.48,
+    "carbs": 77.3
+  },
+  "flour, wheat, all-purpose, enriched, unbleached": {
+    "calories": 358,
+    "fat": 1.48,
+    "carbs": 73.2,
+    "protein": 13.1
+  },
+  "flour, wheat, all-purpose, unenriched, unbleached": {
+    "fat": 1.7,
+    "carbs": 74.6,
+    "calories": 1510.0,
+    "fiber": 3.0,
+    "protein": 12.0
+  },
+  "flour, whole wheat, unenriched": {
+    "fat": 2.73,
+    "carbs": 71.2,
+    "calories": 1550.0,
+    "protein": 15.1,
+    "fiber": 10.6
+  },
+  "flour, bread, white, enriched, unbleached": {
+    "protein": 14.3,
+    "fat": 1.65,
+    "carbs": 72.8,
+    "calories": 1520.0
+  },
+  "flour, rice, white, unenriched": {
+    "calories": 359,
+    "fat": 1.3,
+    "carbs": 79.8,
+    "protein": 6.94,
+    "fiber": 0.5
+  },
+  "flour, corn, yellow, fine meal, enriched": {
+    "fat": 1.74,
+    "fiber": 4.3,
+    "protein": 6.2,
+    "carbs": 80.8,
+    "calories": 1520.0
+  },
+  "onions, red, raw": {
+    "fiber": 2.2,
+    "protein": 0.94,
+    "fat": 0.1,
+    "carbs": 9.93,
+    "calories": 186
+  },
+  "onions, yellow, raw": {
+    "fiber": 1.9,
+    "protein": 0.83,
+    "fat": 0.05,
+    "carbs": 8.61,
+    "calories": 160
+  },
+  "garlic, raw": {
+    "fiber": 2.7,
+    "fat": 0.38,
+    "protein": 6.62,
+    "carbs": 28.2,
+    "calories": 597
+  },
+  "flour, soy, defatted": {
+    "fat": 3.33,
+    "carbs": 32.9,
+    "calories": 1530.0,
+    "protein": 51.1
+  },
+  "flour, soy, full-fat": {
+    "carbs": 27.9,
+    "calories": 1890.0,
+    "protein": 38.6,
+    "fat": 20.7
+  },
+  "flour, rice, brown": {
+    "calories": 365,
+    "protein": 7.19,
+    "fat": 3.85,
+    "carbs": 75.5
+  },
+  "flour, rice, glutinous": {
+    "fat": 1.16,
+    "protein": 6.69,
+    "carbs": 80.1,
+    "calories": 1500.0
+  },
+  "flour, pastry, unenriched, unbleached": {
+    "fat": 1.64,
+    "protein": 8.75,
+    "carbs": 77.2,
+    "calories": 1500.0
+  },
+  "onions, white, raw": {
+    "fiber": 1.2,
+    "fat": 0.13,
+    "protein": 0.89,
+    "carbs": 7.68,
+    "calories": 148
+  },
+  "bananas, overripe, raw": {
+    "fat": 0.22,
+    "fiber": 1.7,
+    "protein": 0.73,
+    "carbs": 20.1,
+    "calories": 357
+  },
+  "bananas, ripe and slightly ripe, raw": {
+    "calories": 97.0,
+    "carbs": 23.0,
+    "fiber": 1.7,
+    "protein": 0.74,
+    "fat": 0.29
+  }
+}

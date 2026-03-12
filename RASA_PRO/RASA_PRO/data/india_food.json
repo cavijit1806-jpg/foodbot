@@ -1,0 +1,3788 @@
+{
+  "odisha": {
+    "breakfast": [
+      {
+        "name": "Chuda Mix",
+        "diet": "veg",
+        "ingredients": [
+          "flattened rice",
+          "onion",
+          "green chilli",
+          "mustard oil",
+          "curry leaves",
+          "lemon"
+        ]
+      },
+      {
+        "name": "Pakhala with Saga",
+        "diet": "veg",
+        "ingredients": [
+          "rice",
+          "water",
+          "leafy greens",
+          "garlic",
+          "mustard oil"
+        ]
+      },
+      {
+        "name": "Chuda Dahi",
+        "diet": "veg",
+        "ingredients": [
+          "flattened rice",
+          "curd",
+          "salt"
+        ]
+      }
+    ],
+    "snack": [
+      {
+        "name": "Dahibara Aloodum",
+        "diet": "veg",
+        "ingredients": [
+          "urad dal",
+          "potato",
+          "curd",
+          "tamarind",
+          "mustard oil"
+        ]
+      },
+      {
+        "name": "Mudhi Mixture",
+        "diet": "veg",
+        "ingredients": [
+          "puffed rice",
+          "onion",
+          "green chilli",
+          "mustard oil",
+          "coriander"
+        ]
+      },
+      {
+        "name": "Chuda Mixa",
+        "diet": "veg",
+        "ingredients": [
+          "flattened rice",
+          "peanuts",
+          "onion",
+          "mustard oil",
+          "green chilli"
+        ]
+      }
+    ],
+    "main course": [
+      {
+        "name": "Pakhala Bhata",
+        "diet": "veg",
+        "ingredients": [
+          "rice",
+          "water",
+          "curd",
+          "curry leaves"
+        ]
+      },
+      {
+        "name": "Dalma",
+        "diet": "veg",
+        "ingredients": [
+          "toor dal",
+          "pumpkin",
+          "raw papaya",
+          "ginger",
+          "mustard seeds"
+        ]
+      },
+      {
+        "name": "Santula",
+        "diet": "veg",
+        "ingredients": [
+          "mixed vegetables",
+          "mustard oil",
+          "garlic",
+          "green chilli"
+        ]
+      },
+      {
+        "name": "Chingudi Jhola",
+        "diet": "non-veg",
+        "ingredients": [
+          "prawns",
+          "onion",
+          "garlic",
+          "ginger",
+          "mustard oil"
+        ]
+      },
+      {
+        "name": "Macha Ghanta",
+        "diet": "non-veg",
+        "ingredients": [
+          "fish head",
+          "potato",
+          "onion",
+          "garlic",
+          "turmeric"
+        ]
+      }
+    ],
+    "dessert": [
+      {
+        "name": "Chhena Poda",
+        "diet": "veg",
+        "ingredients": [
+          "chhena",
+          "sugar",
+          "ghee"
+        ]
+      },
+      {
+        "name": "Rasabali",
+        "diet": "veg",
+        "ingredients": [
+          "chhena",
+          "milk",
+          "sugar"
+        ]
+      },
+      {
+        "name": "Kheer Sagar",
+        "diet": "veg",
+        "ingredients": [
+          "chhena",
+          "condensed milk",
+          "cardamom"
+        ]
+      }
+    ]
+  },
+  "west bengal": {
+    "dessert": [
+      {
+        "name": "Rasgulla",
+        "diet": "veg",
+        "ingredients": [
+          "chhena",
+          "sugar",
+          "cardamom"
+        ]
+      },
+      {
+        "name": "Sandesh",
+        "diet": "veg",
+        "ingredients": [
+          "milk",
+          "sugar",
+          "cardamom"
+        ]
+      },
+      {
+        "name": "Misti Doi",
+        "diet": "veg",
+        "ingredients": [
+          "milk",
+          "jaggery"
+        ]
+      }
+    ],
+    "main course": [
+      {
+        "name": "Shukto",
+        "diet": "veg",
+        "ingredients": [
+          "bitter gourd",
+          "ridge gourd",
+          "banana",
+          "brinjal"
+        ]
+      },
+      {
+        "name": "Mishti Chholar Dal",
+        "diet": "veg",
+        "ingredients": [
+          "chana dal",
+          "ginger",
+          "coconut",
+          "raisins"
+        ]
+      },
+      {
+        "name": "Kosha Mangsho",
+        "diet": "non-veg",
+        "ingredients": [
+          "mutton",
+          "onion",
+          "garlic",
+          "garam masala"
+        ]
+      },
+      {
+        "name": "Chingri Malai Curry",
+        "diet": "non-veg",
+        "ingredients": [
+          "prawns",
+          "coconut milk",
+          "mustard",
+          "green chilli"
+        ]
+      },
+      {
+        "name": "Ilish Bhapa",
+        "diet": "non-veg",
+        "ingredients": [
+          "hilsa fish",
+          "mustard paste",
+          "green chilli"
+        ]
+      }
+    ],
+    "breakfast": [
+      {
+        "name": "Bengali Poha",
+        "diet": "non-veg",
+        "ingredients": [
+          "mustard oil",
+          "fish",
+          "potato"
+        ]
+      },
+      {
+        "name": "Bengali Idli",
+        "diet": "non-veg",
+        "ingredients": [
+          "potato",
+          "fish",
+          "mustard oil"
+        ]
+      },
+      {
+        "name": "Bengali Puttu",
+        "diet": "non-veg",
+        "ingredients": [
+          "chhena",
+          "potato",
+          "fish"
+        ]
+      }
+    ],
+    "snack": [
+      {
+        "name": "Bengali Pakora",
+        "diet": "non-veg",
+        "ingredients": [
+          "fish",
+          "mustard oil",
+          "potato"
+        ]
+      },
+      {
+        "name": "Bengali Bhel Puri",
+        "diet": "non-veg",
+        "ingredients": [
+          "potato",
+          "rice",
+          "mustard oil"
+        ]
+      },
+      {
+        "name": "Bengali Bhajiya",
+        "diet": "non-veg",
+        "ingredients": [
+          "fish",
+          "rice",
+          "potato"
+        ]
+      }
+    ]
+  },
+  "rajasthan": {
+    "dessert": [
+      {
+        "name": "Ghevar",
+        "diet": "veg",
+        "ingredients": [
+          "flour",
+          "ghee",
+          "sugar",
+          "milk"
+        ]
+      },
+      {
+        "name": "Churma Ladoo",
+        "diet": "veg",
+        "ingredients": [
+          "wheat flour",
+          "ghee",
+          "jaggery"
+        ]
+      },
+      {
+        "name": "Rajasthani Payasam",
+        "diet": "non-veg",
+        "ingredients": [
+          "curd",
+          "mutton",
+          "besan"
+        ]
+      }
+    ],
+    "main course": [
+      {
+        "name": "Dal Baati Churma",
+        "diet": "veg",
+        "ingredients": [
+          "moong dal",
+          "wheat flour",
+          "ghee"
+        ]
+      },
+      {
+        "name": "Gatte ki Sabzi",
+        "diet": "veg",
+        "ingredients": [
+          "besan",
+          "curd",
+          "garam masala"
+        ]
+      },
+      {
+        "name": "Ker Sangri",
+        "diet": "veg",
+        "ingredients": [
+          "ker berries",
+          "sangri beans",
+          "spices"
+        ]
+      },
+      {
+        "name": "Laal Maas",
+        "diet": "non-veg",
+        "ingredients": [
+          "mutton",
+          "red chilli",
+          "garlic"
+        ]
+      }
+    ],
+    "breakfast": [
+      {
+        "name": "Rajasthani Poha",
+        "diet": "non-veg",
+        "ingredients": [
+          "ghee",
+          "mutton",
+          "wheat flour"
+        ]
+      },
+      {
+        "name": "Rajasthani Kachori",
+        "diet": "non-veg",
+        "ingredients": [
+          "besan",
+          "wheat flour",
+          "mutton"
+        ]
+      },
+      {
+        "name": "Rajasthani Idli",
+        "diet": "non-veg",
+        "ingredients": [
+          "besan",
+          "mutton",
+          "ghee"
+        ]
+      }
+    ],
+    "snack": [
+      {
+        "name": "Rajasthani Kachori",
+        "diet": "non-veg",
+        "ingredients": [
+          "wheat flour",
+          "mutton",
+          "besan"
+        ]
+      },
+      {
+        "name": "Rajasthani Pakora",
+        "diet": "non-veg",
+        "ingredients": [
+          "ghee",
+          "mutton",
+          "wheat flour"
+        ]
+      },
+      {
+        "name": "Rajasthani Bonda",
+        "diet": "non-veg",
+        "ingredients": [
+          "ghee",
+          "curd",
+          "besan"
+        ]
+      }
+    ]
+  },
+  "punjab": {
+    "breakfast": [
+      {
+        "name": "Aloo Paratha",
+        "diet": "veg",
+        "ingredients": [
+          "wheat flour",
+          "potato",
+          "butter",
+          "green chilli"
+        ]
+      },
+      {
+        "name": "Paneer Paratha",
+        "diet": "veg",
+        "ingredients": [
+          "wheat flour",
+          "paneer",
+          "spices",
+          "butter"
+        ]
+      },
+      {
+        "name": "Punjabi Paratha",
+        "diet": "non-veg",
+        "ingredients": [
+          "wheat flour",
+          "chicken",
+          "paneer"
+        ]
+      }
+    ],
+    "snack": [
+      {
+        "name": "Samosa",
+        "diet": "veg",
+        "ingredients": [
+          "potato",
+          "peas",
+          "flour",
+          "spices"
+        ]
+      },
+      {
+        "name": "Pakora",
+        "diet": "veg",
+        "ingredients": [
+          "besan",
+          "onion",
+          "spices"
+        ]
+      },
+      {
+        "name": "Punjabi Dhokla",
+        "diet": "non-veg",
+        "ingredients": [
+          "paneer",
+          "onion",
+          "chicken"
+        ]
+      }
+    ],
+    "main course": [
+      {
+        "name": "Chole Bhature",
+        "diet": "veg",
+        "ingredients": [
+          "chickpeas",
+          "flour",
+          "spices",
+          "oil"
+        ]
+      },
+      {
+        "name": "Dal Makhani",
+        "diet": "veg",
+        "ingredients": [
+          "urad dal",
+          "rajma",
+          "cream",
+          "butter"
+        ]
+      },
+      {
+        "name": "Sarson da Saag",
+        "diet": "veg",
+        "ingredients": [
+          "mustard greens",
+          "spinach",
+          "butter"
+        ]
+      },
+      {
+        "name": "Butter Chicken",
+        "diet": "non-veg",
+        "ingredients": [
+          "chicken",
+          "butter",
+          "cream",
+          "tomato"
+        ]
+      },
+      {
+        "name": "Tandoori Chicken",
+        "diet": "non-veg",
+        "ingredients": [
+          "chicken",
+          "yogurt",
+          "spices"
+        ]
+      }
+    ],
+    "dessert": [
+      {
+        "name": "Gajar ka Halwa",
+        "diet": "veg",
+        "ingredients": [
+          "carrot",
+          "milk",
+          "ghee",
+          "sugar"
+        ]
+      },
+      {
+        "name": "Lassi",
+        "diet": "veg",
+        "ingredients": [
+          "curd",
+          "sugar"
+        ]
+      },
+      {
+        "name": "Punjabi Jalebi",
+        "diet": "non-veg",
+        "ingredients": [
+          "chicken",
+          "onion",
+          "paneer"
+        ]
+      }
+    ]
+  },
+  "uttar pradesh": {
+    "breakfast": [
+      {
+        "name": "Kachori Sabzi",
+        "diet": "veg",
+        "ingredients": [
+          "flour",
+          "moong dal",
+          "spices"
+        ]
+      },
+      {
+        "name": "UP Style Puttu",
+        "diet": "non-veg",
+        "ingredients": [
+          "wheat flour",
+          "potato",
+          "chicken"
+        ]
+      },
+      {
+        "name": "UP Style Cheela",
+        "diet": "non-veg",
+        "ingredients": [
+          "chicken",
+          "potato",
+          "wheat flour"
+        ]
+      }
+    ],
+    "snack": [
+      {
+        "name": "Samosa",
+        "diet": "veg",
+        "ingredients": [
+          "potato",
+          "peas",
+          "flour"
+        ]
+      },
+      {
+        "name": "UP Style Bhajiya",
+        "diet": "non-veg",
+        "ingredients": [
+          "rice",
+          "wheat flour",
+          "milk"
+        ]
+      },
+      {
+        "name": "UP Style Kachori",
+        "diet": "non-veg",
+        "ingredients": [
+          "milk",
+          "chicken",
+          "potato"
+        ]
+      }
+    ],
+    "main course": [
+      {
+        "name": "Tehri",
+        "diet": "veg",
+        "ingredients": [
+          "rice",
+          "potato",
+          "peas",
+          "spices"
+        ]
+      },
+      {
+        "name": "Rajma Chawal",
+        "diet": "veg",
+        "ingredients": [
+          "rajma",
+          "rice",
+          "spices"
+        ]
+      },
+      {
+        "name": "Nihari",
+        "diet": "non-veg",
+        "ingredients": [
+          "beef",
+          "spices",
+          "wheat flour"
+        ]
+      },
+      {
+        "name": "Chicken Korma",
+        "diet": "non-veg",
+        "ingredients": [
+          "chicken",
+          "curd",
+          "spices"
+        ]
+      }
+    ],
+    "dessert": [
+      {
+        "name": "Petha",
+        "diet": "veg",
+        "ingredients": [
+          "ash gourd",
+          "sugar"
+        ]
+      },
+      {
+        "name": "Rabri",
+        "diet": "veg",
+        "ingredients": [
+          "milk",
+          "sugar"
+        ]
+      },
+      {
+        "name": "UP Style Mysore Pak",
+        "diet": "non-veg",
+        "ingredients": [
+          "potato",
+          "milk",
+          "wheat flour"
+        ]
+      }
+    ]
+  },
+  "bihar": {
+    "breakfast": [
+      {
+        "name": "Sattu Paratha",
+        "diet": "veg",
+        "ingredients": [
+          "sattu",
+          "wheat flour",
+          "spices"
+        ]
+      },
+      {
+        "name": "Bihari Dosa",
+        "diet": "veg",
+        "ingredients": [
+          "wheat flour",
+          "rice",
+          "mustard oil"
+        ]
+      },
+      {
+        "name": "Bihari Puri Sabzi",
+        "diet": "veg",
+        "ingredients": [
+          "potato",
+          "rice",
+          "sattu"
+        ]
+      }
+    ],
+    "snack": [
+      {
+        "name": "Litti",
+        "diet": "veg",
+        "ingredients": [
+          "wheat flour",
+          "sattu",
+          "spices"
+        ]
+      },
+      {
+        "name": "Bihari Vada",
+        "diet": "veg",
+        "ingredients": [
+          "rice",
+          "sattu",
+          "potato"
+        ]
+      },
+      {
+        "name": "Bihari Chaat",
+        "diet": "veg",
+        "ingredients": [
+          "mustard oil",
+          "sattu",
+          "potato"
+        ]
+      }
+    ],
+    "main course": [
+      {
+        "name": "Litti Chokha",
+        "diet": "veg",
+        "ingredients": [
+          "sattu",
+          "tomato",
+          "brinjal",
+          "mustard oil"
+        ]
+      },
+      {
+        "name": "Kadhi Badi",
+        "diet": "veg",
+        "ingredients": [
+          "besan",
+          "curd",
+          "spices"
+        ]
+      },
+      {
+        "name": "Chicken Curry",
+        "diet": "non-veg",
+        "ingredients": [
+          "chicken",
+          "onion",
+          "spices"
+        ]
+      }
+    ],
+    "dessert": [
+      {
+        "name": "Thekua",
+        "diet": "veg",
+        "ingredients": [
+          "wheat flour",
+          "jaggery",
+          "ghee"
+        ]
+      },
+      {
+        "name": "Bihari Payasam",
+        "diet": "veg",
+        "ingredients": [
+          "rice",
+          "sattu",
+          "wheat flour"
+        ]
+      },
+      {
+        "name": "Bihari Jalebi",
+        "diet": "veg",
+        "ingredients": [
+          "rice",
+          "wheat flour",
+          "mustard oil"
+        ]
+      }
+    ]
+  },
+  "madhya pradesh": {
+    "breakfast": [
+      {
+        "name": "Poha",
+        "diet": "veg",
+        "ingredients": [
+          "flattened rice",
+          "onion",
+          "mustard seeds"
+        ]
+      },
+      {
+        "name": "MP Special Puttu",
+        "diet": "non-veg",
+        "ingredients": [
+          "wheat flour",
+          "milk",
+          "potato"
+        ]
+      },
+      {
+        "name": "MP Special Upma",
+        "diet": "non-veg",
+        "ingredients": [
+          "flattened rice",
+          "chicken",
+          "potato"
+        ]
+      }
+    ],
+    "snack": [
+      {
+        "name": "Bhutte ka Kees",
+        "diet": "veg",
+        "ingredients": [
+          "corn",
+          "milk",
+          "spices"
+        ]
+      },
+      {
+        "name": "MP Special Bonda",
+        "diet": "non-veg",
+        "ingredients": [
+          "flattened rice",
+          "wheat flour",
+          "potato"
+        ]
+      },
+      {
+        "name": "MP Special Bhajiya",
+        "diet": "non-veg",
+        "ingredients": [
+          "chicken",
+          "milk",
+          "flattened rice"
+        ]
+      }
+    ],
+    "main course": [
+      {
+        "name": "Dal Bafla",
+        "diet": "veg",
+        "ingredients": [
+          "wheat flour",
+          "toor dal",
+          "ghee"
+        ]
+      },
+      {
+        "name": "Sabudana Khichdi",
+        "diet": "veg",
+        "ingredients": [
+          "sabudana",
+          "peanuts",
+          "potato"
+        ]
+      },
+      {
+        "name": "Mutton Curry",
+        "diet": "non-veg",
+        "ingredients": [
+          "mutton",
+          "onion",
+          "spices"
+        ]
+      }
+    ],
+    "dessert": [
+      {
+        "name": "Mawa Bati",
+        "diet": "veg",
+        "ingredients": [
+          "mawa",
+          "flour",
+          "sugar"
+        ]
+      },
+      {
+        "name": "MP Special Halwa",
+        "diet": "non-veg",
+        "ingredients": [
+          "chicken",
+          "flattened rice",
+          "wheat flour"
+        ]
+      },
+      {
+        "name": "MP Special Mysore Pak",
+        "diet": "non-veg",
+        "ingredients": [
+          "potato",
+          "wheat flour",
+          "milk"
+        ]
+      }
+    ]
+  },
+  "maharashtra": {
+    "breakfast": [
+      {
+        "name": "Poha",
+        "diet": "veg",
+        "ingredients": [
+          "flattened rice",
+          "onion",
+          "mustard seeds",
+          "peanuts"
+        ]
+      },
+      {
+        "name": "Upma",
+        "diet": "veg",
+        "ingredients": [
+          "semolina",
+          "curry leaves",
+          "mustard seeds"
+        ]
+      },
+      {
+        "name": "Maharashtrian Kachori",
+        "diet": "veg",
+        "ingredients": [
+          "peanuts",
+          "potato",
+          "flattened rice"
+        ]
+      }
+    ],
+    "snack": [
+      {
+        "name": "Vada Pav",
+        "diet": "veg",
+        "ingredients": [
+          "potato",
+          "bread bun",
+          "garlic chutney"
+        ]
+      },
+      {
+        "name": "Sabudana Vada",
+        "diet": "veg",
+        "ingredients": [
+          "sabudana",
+          "potato",
+          "peanuts"
+        ]
+      },
+      {
+        "name": "Maharashtrian Dhokla",
+        "diet": "veg",
+        "ingredients": [
+          "potato",
+          "coconut",
+          "flattened rice"
+        ]
+      }
+    ],
+    "main course": [
+      {
+        "name": "Pav Bhaji",
+        "diet": "veg",
+        "ingredients": [
+          "mixed vegetables",
+          "butter",
+          "bread"
+        ]
+      },
+      {
+        "name": "Varan Bhaat",
+        "diet": "veg",
+        "ingredients": [
+          "toor dal",
+          "rice",
+          "ghee"
+        ]
+      },
+      {
+        "name": "Chicken Kolhapuri",
+        "diet": "non-veg",
+        "ingredients": [
+          "chicken",
+          "red chilli",
+          "onion"
+        ]
+      },
+      {
+        "name": "Bombil Fry",
+        "diet": "non-veg",
+        "ingredients": [
+          "bombay duck fish",
+          "rice flour",
+          "oil"
+        ]
+      }
+    ],
+    "dessert": [
+      {
+        "name": "Puran Poli",
+        "diet": "veg",
+        "ingredients": [
+          "chana dal",
+          "jaggery",
+          "wheat flour"
+        ]
+      },
+      {
+        "name": "Shrikhand",
+        "diet": "veg",
+        "ingredients": [
+          "curd",
+          "sugar",
+          "cardamom"
+        ]
+      },
+      {
+        "name": "Maharashtrian Mysore Pak",
+        "diet": "veg",
+        "ingredients": [
+          "flattened rice",
+          "peanuts",
+          "potato"
+        ]
+      }
+    ]
+  },
+  "gujarat": {
+    "breakfast": [
+      {
+        "name": "Thepla",
+        "diet": "veg",
+        "ingredients": [
+          "wheat flour",
+          "methi leaves",
+          "spices"
+        ]
+      },
+      {
+        "name": "Gujarati Bhature",
+        "diet": "veg",
+        "ingredients": [
+          "wheat flour",
+          "methi leaves",
+          "besan"
+        ]
+      },
+      {
+        "name": "Gujarati Cheela",
+        "diet": "veg",
+        "ingredients": [
+          "ghee",
+          "methi leaves",
+          "curd"
+        ]
+      }
+    ],
+    "snack": [
+      {
+        "name": "Dhokla",
+        "diet": "veg",
+        "ingredients": [
+          "besan",
+          "curd",
+          "mustard seeds"
+        ]
+      },
+      {
+        "name": "Khandvi",
+        "diet": "veg",
+        "ingredients": [
+          "besan",
+          "curd",
+          "sesame seeds"
+        ]
+      },
+      {
+        "name": "Gujarati Khaman",
+        "diet": "veg",
+        "ingredients": [
+          "curd",
+          "ghee",
+          "wheat flour"
+        ]
+      }
+    ],
+    "main course": [
+      {
+        "name": "Undhiyu",
+        "diet": "veg",
+        "ingredients": [
+          "mixed vegetables",
+          "fenugreek dumplings"
+        ]
+      },
+      {
+        "name": "Dal Dhokli",
+        "diet": "veg",
+        "ingredients": [
+          "toor dal",
+          "wheat flour",
+          "spices"
+        ]
+      },
+      {
+        "name": "Gujarati Fish Curry",
+        "diet": "veg",
+        "ingredients": [
+          "curd",
+          "besan",
+          "methi leaves"
+        ]
+      }
+    ],
+    "dessert": [
+      {
+        "name": "Basundi",
+        "diet": "veg",
+        "ingredients": [
+          "milk",
+          "sugar",
+          "nuts"
+        ]
+      },
+      {
+        "name": "Mohanthal",
+        "diet": "veg",
+        "ingredients": [
+          "besan",
+          "ghee",
+          "sugar"
+        ]
+      },
+      {
+        "name": "Gujarati Kheer",
+        "diet": "veg",
+        "ingredients": [
+          "ghee",
+          "wheat flour",
+          "curd"
+        ]
+      }
+    ]
+  },
+  "haryana": {
+    "breakfast": [
+      {
+        "name": "Bajra Roti",
+        "diet": "veg",
+        "ingredients": [
+          "bajra flour",
+          "water"
+        ]
+      },
+      {
+        "name": "Haryanvi Puttu",
+        "diet": "veg",
+        "ingredients": [
+          "wheat flour",
+          "bajra flour",
+          "butter"
+        ]
+      },
+      {
+        "name": "Haryanvi Upma",
+        "diet": "veg",
+        "ingredients": [
+          "bajra flour",
+          "milk",
+          "wheat flour"
+        ]
+      }
+    ],
+    "snack": [
+      {
+        "name": "Besan Pakora",
+        "diet": "veg",
+        "ingredients": [
+          "besan",
+          "onion",
+          "spices"
+        ]
+      },
+      {
+        "name": "Haryanvi Kachori",
+        "diet": "veg",
+        "ingredients": [
+          "milk",
+          "bajra flour",
+          "wheat flour"
+        ]
+      },
+      {
+        "name": "Haryanvi Bonda",
+        "diet": "veg",
+        "ingredients": [
+          "bajra flour",
+          "butter",
+          "curd"
+        ]
+      }
+    ],
+    "main course": [
+      {
+        "name": "Kadhi Pakora",
+        "diet": "veg",
+        "ingredients": [
+          "besan",
+          "curd",
+          "spices"
+        ]
+      },
+      {
+        "name": "Mixed Dal",
+        "diet": "veg",
+        "ingredients": [
+          "toor dal",
+          "chana dal",
+          "moong dal"
+        ]
+      },
+      {
+        "name": "Chicken Curry",
+        "diet": "non-veg",
+        "ingredients": [
+          "chicken",
+          "onion",
+          "spices"
+        ]
+      }
+    ],
+    "dessert": [
+      {
+        "name": "Churma",
+        "diet": "veg",
+        "ingredients": [
+          "wheat flour",
+          "ghee",
+          "jaggery"
+        ]
+      },
+      {
+        "name": "Haryanvi Kheer",
+        "diet": "veg",
+        "ingredients": [
+          "butter",
+          "wheat flour",
+          "milk"
+        ]
+      },
+      {
+        "name": "Haryanvi Halwa",
+        "diet": "veg",
+        "ingredients": [
+          "curd",
+          "milk",
+          "wheat flour"
+        ]
+      }
+    ]
+  },
+  "chhattisgarh": {
+    "breakfast": [
+      {
+        "name": "Cheela",
+        "diet": "veg",
+        "ingredients": [
+          "rice batter",
+          "urad dal"
+        ]
+      },
+      {
+        "name": "Chhattisgarhi Appam",
+        "diet": "non-veg",
+        "ingredients": [
+          "mustard oil",
+          "rice flour",
+          "water"
+        ]
+      },
+      {
+        "name": "Chhattisgarhi Cheela",
+        "diet": "non-veg",
+        "ingredients": [
+          "chicken",
+          "mustard oil",
+          "potato"
+        ]
+      }
+    ],
+    "snack": [
+      {
+        "name": "Fara",
+        "diet": "veg",
+        "ingredients": [
+          "rice flour",
+          "chana dal"
+        ]
+      },
+      {
+        "name": "Chhattisgarhi Kachori",
+        "diet": "non-veg",
+        "ingredients": [
+          "rice flour",
+          "potato",
+          "water"
+        ]
+      },
+      {
+        "name": "Chhattisgarhi Vada",
+        "diet": "non-veg",
+        "ingredients": [
+          "potato",
+          "chicken",
+          "water"
+        ]
+      }
+    ],
+    "main course": [
+      {
+        "name": "Chila Curry",
+        "diet": "veg",
+        "ingredients": [
+          "rice flour",
+          "curd",
+          "spices"
+        ]
+      },
+      {
+        "name": "Bore Baasi",
+        "diet": "veg",
+        "ingredients": [
+          "rice",
+          "water"
+        ]
+      },
+      {
+        "name": "Mutton Curry",
+        "diet": "non-veg",
+        "ingredients": [
+          "mutton",
+          "spices",
+          "onion"
+        ]
+      }
+    ],
+    "dessert": [
+      {
+        "name": "Dehrori",
+        "diet": "veg",
+        "ingredients": [
+          "rice",
+          "curd",
+          "jaggery"
+        ]
+      },
+      {
+        "name": "Chhattisgarhi Jalebi",
+        "diet": "non-veg",
+        "ingredients": [
+          "mustard oil",
+          "chicken",
+          "potato"
+        ]
+      },
+      {
+        "name": "Chhattisgarhi Mysore Pak",
+        "diet": "non-veg",
+        "ingredients": [
+          "rice flour",
+          "potato",
+          "chicken"
+        ]
+      }
+    ]
+  },
+  "tamil nadu": {
+    "breakfast": [
+      {
+        "name": "Idli",
+        "diet": "veg",
+        "ingredients": [
+          "rice",
+          "urad dal",
+          "salt"
+        ]
+      },
+      {
+        "name": "Dosa",
+        "diet": "veg",
+        "ingredients": [
+          "rice",
+          "urad dal"
+        ]
+      },
+      {
+        "name": "Tamil Appam",
+        "diet": "non-veg",
+        "ingredients": [
+          "coconut",
+          "chicken",
+          "rice"
+        ]
+      }
+    ],
+    "snack": [
+      {
+        "name": "Vada",
+        "diet": "veg",
+        "ingredients": [
+          "urad dal",
+          "pepper",
+          "curry leaves"
+        ]
+      },
+      {
+        "name": "Tamil Chaat",
+        "diet": "non-veg",
+        "ingredients": [
+          "coconut",
+          "chicken",
+          "tamarind"
+        ]
+      },
+      {
+        "name": "Tamil Bhajiya",
+        "diet": "non-veg",
+        "ingredients": [
+          "urad dal",
+          "rice",
+          "coconut"
+        ]
+      }
+    ],
+    "main course": [
+      {
+        "name": "Sambar",
+        "diet": "veg",
+        "ingredients": [
+          "toor dal",
+          "vegetables",
+          "tamarind"
+        ]
+      },
+      {
+        "name": "Rasam",
+        "diet": "veg",
+        "ingredients": [
+          "tomato",
+          "pepper",
+          "tamarind"
+        ]
+      },
+      {
+        "name": "Chicken Chettinad",
+        "diet": "non-veg",
+        "ingredients": [
+          "chicken",
+          "pepper",
+          "coconut"
+        ]
+      },
+      {
+        "name": "Fish Curry",
+        "diet": "non-veg",
+        "ingredients": [
+          "fish",
+          "tamarind",
+          "spices"
+        ]
+      }
+    ],
+    "dessert": [
+      {
+        "name": "Pongal",
+        "diet": "veg",
+        "ingredients": [
+          "rice",
+          "jaggery",
+          "ghee"
+        ]
+      },
+      {
+        "name": "Payasam",
+        "diet": "veg",
+        "ingredients": [
+          "milk",
+          "rice",
+          "jaggery"
+        ]
+      },
+      {
+        "name": "Tamil Jalebi",
+        "diet": "non-veg",
+        "ingredients": [
+          "rice",
+          "urad dal",
+          "chicken"
+        ]
+      }
+    ]
+  },
+  "kerala": {
+    "breakfast": [
+      {
+        "name": "Puttu",
+        "diet": "veg",
+        "ingredients": [
+          "rice flour",
+          "coconut"
+        ]
+      },
+      {
+        "name": "Appam",
+        "diet": "veg",
+        "ingredients": [
+          "rice",
+          "coconut milk"
+        ]
+      },
+      {
+        "name": "Kerala Style Puri Sabzi",
+        "diet": "non-veg",
+        "ingredients": [
+          "coconut oil",
+          "beef",
+          "coconut"
+        ]
+      }
+    ],
+    "snack": [
+      {
+        "name": "Pazham Pori",
+        "diet": "veg",
+        "ingredients": [
+          "banana",
+          "flour",
+          "oil"
+        ]
+      },
+      {
+        "name": "Kerala Style Kachori",
+        "diet": "non-veg",
+        "ingredients": [
+          "beef",
+          "coconut oil",
+          "fish"
+        ]
+      },
+      {
+        "name": "Kerala Style Bhel Puri",
+        "diet": "non-veg",
+        "ingredients": [
+          "rice",
+          "beef",
+          "coconut"
+        ]
+      }
+    ],
+    "main course": [
+      {
+        "name": "Avial",
+        "diet": "veg",
+        "ingredients": [
+          "mixed vegetables",
+          "coconut",
+          "curd"
+        ]
+      },
+      {
+        "name": "Sambar",
+        "diet": "veg",
+        "ingredients": [
+          "toor dal",
+          "vegetables"
+        ]
+      },
+      {
+        "name": "Kerala Fish Curry",
+        "diet": "non-veg",
+        "ingredients": [
+          "fish",
+          "coconut",
+          "tamarind"
+        ]
+      },
+      {
+        "name": "Beef Fry",
+        "diet": "non-veg",
+        "ingredients": [
+          "beef",
+          "coconut",
+          "spices"
+        ]
+      }
+    ],
+    "dessert": [
+      {
+        "name": "Ada Pradhaman",
+        "diet": "veg",
+        "ingredients": [
+          "rice flakes",
+          "jaggery",
+          "coconut milk"
+        ]
+      },
+      {
+        "name": "Kerala Style Mysore Pak",
+        "diet": "non-veg",
+        "ingredients": [
+          "coconut oil",
+          "beef",
+          "rice"
+        ]
+      },
+      {
+        "name": "Kerala Style Shrikhand",
+        "diet": "non-veg",
+        "ingredients": [
+          "fish",
+          "coconut",
+          "rice"
+        ]
+      }
+    ]
+  },
+  "andhra pradesh": {
+    "breakfast": [
+      {
+        "name": "Pesarattu",
+        "diet": "veg",
+        "ingredients": [
+          "green gram",
+          "ginger"
+        ]
+      },
+      {
+        "name": "Andhra Kachori",
+        "diet": "non-veg",
+        "ingredients": [
+          "chicken",
+          "tamarind",
+          "peanuts"
+        ]
+      },
+      {
+        "name": "Andhra Dosa",
+        "diet": "non-veg",
+        "ingredients": [
+          "peanuts",
+          "tamarind",
+          "rice"
+        ]
+      }
+    ],
+    "snack": [
+      {
+        "name": "Punugulu",
+        "diet": "veg",
+        "ingredients": [
+          "dosa batter",
+          "onion",
+          "oil"
+        ]
+      },
+      {
+        "name": "Andhra Samosa",
+        "diet": "non-veg",
+        "ingredients": [
+          "rice",
+          "chicken",
+          "red chilli"
+        ]
+      },
+      {
+        "name": "Andhra Bonda",
+        "diet": "non-veg",
+        "ingredients": [
+          "peanuts",
+          "rice",
+          "red chilli"
+        ]
+      }
+    ],
+    "main course": [
+      {
+        "name": "Pulihora",
+        "diet": "veg",
+        "ingredients": [
+          "rice",
+          "tamarind",
+          "spices"
+        ]
+      },
+      {
+        "name": "Gutti Vankaya",
+        "diet": "veg",
+        "ingredients": [
+          "brinjal",
+          "peanuts",
+          "spices"
+        ]
+      },
+      {
+        "name": "Andhra Chicken Curry",
+        "diet": "non-veg",
+        "ingredients": [
+          "chicken",
+          "red chilli",
+          "onion"
+        ]
+      },
+      {
+        "name": "Fish Pulusu",
+        "diet": "non-veg",
+        "ingredients": [
+          "fish",
+          "tamarind",
+          "spices"
+        ]
+      }
+    ],
+    "dessert": [
+      {
+        "name": "Pootharekulu",
+        "diet": "veg",
+        "ingredients": [
+          "rice flour",
+          "jaggery",
+          "ghee"
+        ]
+      },
+      {
+        "name": "Andhra Kheer",
+        "diet": "non-veg",
+        "ingredients": [
+          "red chilli",
+          "rice",
+          "chicken"
+        ]
+      },
+      {
+        "name": "Andhra Barfi",
+        "diet": "non-veg",
+        "ingredients": [
+          "rice",
+          "peanuts",
+          "tamarind"
+        ]
+      }
+    ]
+  },
+  "telangana": {
+    "breakfast": [
+      {
+        "name": "Jonna Rotte",
+        "diet": "veg",
+        "ingredients": [
+          "jowar flour",
+          "water"
+        ]
+      },
+      {
+        "name": "Telangana Special Idli",
+        "diet": "non-veg",
+        "ingredients": [
+          "tamarind",
+          "rice",
+          "mutton"
+        ]
+      },
+      {
+        "name": "Telangana Special Appam",
+        "diet": "non-veg",
+        "ingredients": [
+          "chicken",
+          "red chilli",
+          "tamarind"
+        ]
+      }
+    ],
+    "snack": [
+      {
+        "name": "Sakinalu",
+        "diet": "veg",
+        "ingredients": [
+          "rice flour",
+          "sesame seeds"
+        ]
+      },
+      {
+        "name": "Telangana Special Kachori",
+        "diet": "non-veg",
+        "ingredients": [
+          "tamarind",
+          "red chilli",
+          "rice"
+        ]
+      },
+      {
+        "name": "Telangana Special Dhokla",
+        "diet": "non-veg",
+        "ingredients": [
+          "tamarind",
+          "chicken",
+          "mutton"
+        ]
+      }
+    ],
+    "main course": [
+      {
+        "name": "Sarva Pindi",
+        "diet": "veg",
+        "ingredients": [
+          "rice flour",
+          "peanuts",
+          "chana dal"
+        ]
+      },
+      {
+        "name": "Bagara Baingan",
+        "diet": "veg",
+        "ingredients": [
+          "brinjal",
+          "sesame",
+          "peanuts"
+        ]
+      },
+      {
+        "name": "Hyderabadi Biryani",
+        "diet": "non-veg",
+        "ingredients": [
+          "chicken",
+          "basmati rice",
+          "spices"
+        ]
+      },
+      {
+        "name": "Mutton Dalcha",
+        "diet": "non-veg",
+        "ingredients": [
+          "mutton",
+          "toor dal",
+          "spices"
+        ]
+      }
+    ],
+    "dessert": [
+      {
+        "name": "Double Ka Meetha",
+        "diet": "veg",
+        "ingredients": [
+          "bread",
+          "milk",
+          "sugar"
+        ]
+      },
+      {
+        "name": "Telangana Special Barfi",
+        "diet": "non-veg",
+        "ingredients": [
+          "chicken",
+          "rice",
+          "red chilli"
+        ]
+      },
+      {
+        "name": "Telangana Special Jalebi",
+        "diet": "non-veg",
+        "ingredients": [
+          "tamarind",
+          "red chilli",
+          "rice"
+        ]
+      }
+    ]
+  },
+  "karnataka": {
+    "breakfast": [
+      {
+        "name": "Ragi Mudde",
+        "diet": "veg",
+        "ingredients": [
+          "ragi flour",
+          "water"
+        ]
+      },
+      {
+        "name": "Akki Roti",
+        "diet": "veg",
+        "ingredients": [
+          "rice flour",
+          "onion"
+        ]
+      },
+      {
+        "name": "Kannadiga Dosa",
+        "diet": "non-veg",
+        "ingredients": [
+          "chicken",
+          "ragi flour",
+          "coconut"
+        ]
+      }
+    ],
+    "snack": [
+      {
+        "name": "Maddur Vada",
+        "diet": "veg",
+        "ingredients": [
+          "rice flour",
+          "onion",
+          "oil"
+        ]
+      },
+      {
+        "name": "Kannadiga Samosa",
+        "diet": "non-veg",
+        "ingredients": [
+          "coconut",
+          "rice",
+          "toor dal"
+        ]
+      },
+      {
+        "name": "Kannadiga Chaat",
+        "diet": "non-veg",
+        "ingredients": [
+          "coconut",
+          "toor dal",
+          "ragi flour"
+        ]
+      }
+    ],
+    "main course": [
+      {
+        "name": "Bisi Bele Bath",
+        "diet": "veg",
+        "ingredients": [
+          "rice",
+          "toor dal",
+          "vegetables"
+        ]
+      },
+      {
+        "name": "Sambar",
+        "diet": "veg",
+        "ingredients": [
+          "toor dal",
+          "vegetables"
+        ]
+      },
+      {
+        "name": "Chicken Ghee Roast",
+        "diet": "non-veg",
+        "ingredients": [
+          "chicken",
+          "ghee",
+          "red chilli"
+        ]
+      },
+      {
+        "name": "Mangalorean Fish Curry",
+        "diet": "non-veg",
+        "ingredients": [
+          "fish",
+          "coconut",
+          "tamarind"
+        ]
+      }
+    ],
+    "dessert": [
+      {
+        "name": "Mysore Pak",
+        "diet": "veg",
+        "ingredients": [
+          "besan",
+          "ghee",
+          "sugar"
+        ]
+      },
+      {
+        "name": "Kannadiga Payasam",
+        "diet": "non-veg",
+        "ingredients": [
+          "rice",
+          "toor dal",
+          "chicken"
+        ]
+      },
+      {
+        "name": "Kannadiga Mysore Pak",
+        "diet": "non-veg",
+        "ingredients": [
+          "toor dal",
+          "rice",
+          "coconut"
+        ]
+      }
+    ]
+  },
+  "assam": {
+    "breakfast": [
+      {
+        "name": "Poita Bhat",
+        "diet": "veg",
+        "ingredients": [
+          "rice",
+          "water",
+          "salt"
+        ]
+      },
+      {
+        "name": "Assam Kachori",
+        "diet": "veg",
+        "ingredients": [
+          "rice",
+          "spices",
+          "wheat flour"
+        ]
+      },
+      {
+        "name": "Assam Upma",
+        "diet": "veg",
+        "ingredients": [
+          "milk",
+          "spices",
+          "rice"
+        ]
+      }
+    ],
+    "snack": [
+      {
+        "name": "Til Pitha",
+        "diet": "veg",
+        "ingredients": [
+          "rice flour",
+          "black sesame",
+          "jaggery"
+        ]
+      },
+      {
+        "name": "Assam Bhajiya",
+        "diet": "veg",
+        "ingredients": [
+          "spices",
+          "potato",
+          "wheat flour"
+        ]
+      },
+      {
+        "name": "Assam Dhokla",
+        "diet": "veg",
+        "ingredients": [
+          "wheat flour",
+          "rice",
+          "spices"
+        ]
+      }
+    ],
+    "main course": [
+      {
+        "name": "Khar",
+        "diet": "veg",
+        "ingredients": [
+          "raw papaya",
+          "alkaline water",
+          "spices"
+        ]
+      },
+      {
+        "name": "Masor Tenga",
+        "diet": "non-veg",
+        "ingredients": [
+          "fish",
+          "tamarind",
+          "tomato"
+        ]
+      },
+      {
+        "name": "Duck Curry",
+        "diet": "non-veg",
+        "ingredients": [
+          "duck",
+          "pumpkin",
+          "spices"
+        ]
+      }
+    ],
+    "dessert": [
+      {
+        "name": "Payokh",
+        "diet": "veg",
+        "ingredients": [
+          "rice",
+          "milk",
+          "sugar"
+        ]
+      },
+      {
+        "name": "Assam Barfi",
+        "diet": "veg",
+        "ingredients": [
+          "potato",
+          "milk",
+          "rice"
+        ]
+      },
+      {
+        "name": "Assam Jalebi",
+        "diet": "veg",
+        "ingredients": [
+          "rice",
+          "spices",
+          "wheat flour"
+        ]
+      }
+    ]
+  },
+  "manipur": {
+    "breakfast": [
+      {
+        "name": "Chamthong",
+        "diet": "veg",
+        "ingredients": [
+          "vegetables",
+          "ginger",
+          "salt"
+        ]
+      },
+      {
+        "name": "Manipur Puri Sabzi",
+        "diet": "veg",
+        "ingredients": [
+          "milk",
+          "wheat flour",
+          "potato"
+        ]
+      },
+      {
+        "name": "Manipur Puttu",
+        "diet": "veg",
+        "ingredients": [
+          "potato",
+          "milk",
+          "spices"
+        ]
+      }
+    ],
+    "snack": [
+      {
+        "name": "Kanghou",
+        "diet": "veg",
+        "ingredients": [
+          "vegetables",
+          "oil",
+          "spices"
+        ]
+      },
+      {
+        "name": "Manipur Vada",
+        "diet": "veg",
+        "ingredients": [
+          "potato",
+          "spices",
+          "rice"
+        ]
+      },
+      {
+        "name": "Manipur Samosa",
+        "diet": "veg",
+        "ingredients": [
+          "spices",
+          "rice",
+          "potato"
+        ]
+      }
+    ],
+    "main course": [
+      {
+        "name": "Eromba",
+        "diet": "veg",
+        "ingredients": [
+          "vegetables",
+          "chilli",
+          "fermented fish"
+        ]
+      },
+      {
+        "name": "Nga Thongba",
+        "diet": "non-veg",
+        "ingredients": [
+          "fish",
+          "ginger",
+          "onion"
+        ]
+      },
+      {
+        "name": "Manipur Saag Paneer",
+        "diet": "veg",
+        "ingredients": [
+          "potato",
+          "rice",
+          "spices"
+        ]
+      }
+    ],
+    "dessert": [
+      {
+        "name": "Chak Hao Kheer",
+        "diet": "veg",
+        "ingredients": [
+          "black rice",
+          "milk",
+          "sugar"
+        ]
+      },
+      {
+        "name": "Manipur Ladoo",
+        "diet": "veg",
+        "ingredients": [
+          "wheat flour",
+          "milk",
+          "rice"
+        ]
+      },
+      {
+        "name": "Manipur Rasgulla",
+        "diet": "veg",
+        "ingredients": [
+          "rice",
+          "potato",
+          "spices"
+        ]
+      }
+    ]
+  },
+  "nagaland": {
+    "breakfast": [
+      {
+        "name": "Sticky Rice",
+        "diet": "veg",
+        "ingredients": [
+          "sticky rice",
+          "water"
+        ]
+      },
+      {
+        "name": "Nagaland Puri Sabzi",
+        "diet": "veg",
+        "ingredients": [
+          "spices",
+          "wheat flour",
+          "potato"
+        ]
+      },
+      {
+        "name": "Nagaland Appam",
+        "diet": "veg",
+        "ingredients": [
+          "potato",
+          "milk",
+          "rice"
+        ]
+      }
+    ],
+    "snack": [
+      {
+        "name": "Roasted Corn",
+        "diet": "veg",
+        "ingredients": [
+          "corn",
+          "salt"
+        ]
+      },
+      {
+        "name": "Nagaland Pakora",
+        "diet": "veg",
+        "ingredients": [
+          "milk",
+          "spices",
+          "wheat flour"
+        ]
+      },
+      {
+        "name": "Nagaland Samosa",
+        "diet": "veg",
+        "ingredients": [
+          "spices",
+          "potato",
+          "rice"
+        ]
+      }
+    ],
+    "main course": [
+      {
+        "name": "Galho",
+        "diet": "non-veg",
+        "ingredients": [
+          "rice",
+          "vegetables",
+          "pork"
+        ]
+      },
+      {
+        "name": "Smoked Pork Curry",
+        "diet": "non-veg",
+        "ingredients": [
+          "pork",
+          "bamboo shoot",
+          "chilli"
+        ]
+      },
+      {
+        "name": "Nagaland Chicken Curry",
+        "diet": "veg",
+        "ingredients": [
+          "wheat flour",
+          "milk",
+          "potato"
+        ]
+      }
+    ],
+    "dessert": [
+      {
+        "name": "Rice Cake",
+        "diet": "veg",
+        "ingredients": [
+          "rice flour",
+          "water"
+        ]
+      },
+      {
+        "name": "Nagaland Shrikhand",
+        "diet": "veg",
+        "ingredients": [
+          "potato",
+          "milk",
+          "spices"
+        ]
+      },
+      {
+        "name": "Nagaland Mysore Pak",
+        "diet": "veg",
+        "ingredients": [
+          "wheat flour",
+          "potato",
+          "rice"
+        ]
+      }
+    ]
+  },
+  "tripura": {
+    "breakfast": [
+      {
+        "name": "Chakhwi",
+        "diet": "veg",
+        "ingredients": [
+          "vegetables",
+          "alkaline water"
+        ]
+      },
+      {
+        "name": "Tripura Puri Sabzi",
+        "diet": "veg",
+        "ingredients": [
+          "potato",
+          "rice",
+          "spices"
+        ]
+      },
+      {
+        "name": "Tripura Idli",
+        "diet": "veg",
+        "ingredients": [
+          "rice",
+          "wheat flour",
+          "potato"
+        ]
+      }
+    ],
+    "snack": [
+      {
+        "name": "Mosdeng",
+        "diet": "veg",
+        "ingredients": [
+          "tomato",
+          "onion",
+          "chilli"
+        ]
+      },
+      {
+        "name": "Tripura Bhajiya",
+        "diet": "veg",
+        "ingredients": [
+          "wheat flour",
+          "spices",
+          "rice"
+        ]
+      },
+      {
+        "name": "Tripura Samosa",
+        "diet": "veg",
+        "ingredients": [
+          "milk",
+          "wheat flour",
+          "potato"
+        ]
+      }
+    ],
+    "main course": [
+      {
+        "name": "Mui Borok",
+        "diet": "non-veg",
+        "ingredients": [
+          "fermented fish",
+          "vegetables",
+          "chilli"
+        ]
+      },
+      {
+        "name": "Pork Curry",
+        "diet": "non-veg",
+        "ingredients": [
+          "pork",
+          "spices",
+          "bamboo shoot"
+        ]
+      },
+      {
+        "name": "Tripura Paneer Tikka Masala",
+        "diet": "veg",
+        "ingredients": [
+          "potato",
+          "wheat flour",
+          "spices"
+        ]
+      }
+    ],
+    "dessert": [
+      {
+        "name": "Awan Bangwi",
+        "diet": "veg",
+        "ingredients": [
+          "rice flour",
+          "jaggery"
+        ]
+      },
+      {
+        "name": "Tripura Payasam",
+        "diet": "veg",
+        "ingredients": [
+          "rice",
+          "wheat flour",
+          "potato"
+        ]
+      },
+      {
+        "name": "Tripura Shrikhand",
+        "diet": "veg",
+        "ingredients": [
+          "rice",
+          "spices",
+          "potato"
+        ]
+      }
+    ]
+  },
+  "meghalaya": {
+    "breakfast": [
+      {
+        "name": "Jadoh Rice",
+        "diet": "veg",
+        "ingredients": [
+          "rice",
+          "ginger",
+          "spices"
+        ]
+      },
+      {
+        "name": "Meghalaya Kachori",
+        "diet": "veg",
+        "ingredients": [
+          "wheat flour",
+          "milk",
+          "rice"
+        ]
+      },
+      {
+        "name": "Meghalaya Paratha",
+        "diet": "veg",
+        "ingredients": [
+          "potato",
+          "spices",
+          "milk"
+        ]
+      }
+    ],
+    "snack": [
+      {
+        "name": "Tungrymbai",
+        "diet": "veg",
+        "ingredients": [
+          "fermented soybean",
+          "onion",
+          "chilli"
+        ]
+      },
+      {
+        "name": "Meghalaya Chaat",
+        "diet": "veg",
+        "ingredients": [
+          "milk",
+          "wheat flour",
+          "potato"
+        ]
+      },
+      {
+        "name": "Meghalaya Chaat",
+        "diet": "veg",
+        "ingredients": [
+          "potato",
+          "rice",
+          "wheat flour"
+        ]
+      }
+    ],
+    "main course": [
+      {
+        "name": "Dohneiiong",
+        "diet": "non-veg",
+        "ingredients": [
+          "pork",
+          "black sesame",
+          "ginger"
+        ]
+      },
+      {
+        "name": "Jadoh",
+        "diet": "non-veg",
+        "ingredients": [
+          "rice",
+          "pork",
+          "spices"
+        ]
+      },
+      {
+        "name": "Meghalaya Pulao",
+        "diet": "veg",
+        "ingredients": [
+          "milk",
+          "spices",
+          "potato"
+        ]
+      }
+    ],
+    "dessert": [
+      {
+        "name": "Pukhlein",
+        "diet": "veg",
+        "ingredients": [
+          "rice flour",
+          "jaggery"
+        ]
+      },
+      {
+        "name": "Meghalaya Barfi",
+        "diet": "veg",
+        "ingredients": [
+          "milk",
+          "potato",
+          "spices"
+        ]
+      },
+      {
+        "name": "Meghalaya Jalebi",
+        "diet": "veg",
+        "ingredients": [
+          "rice",
+          "potato",
+          "milk"
+        ]
+      }
+    ]
+  },
+  "mizoram": {
+    "breakfast": [
+      {
+        "name": "Bai",
+        "diet": "veg",
+        "ingredients": [
+          "vegetables",
+          "bamboo shoot"
+        ]
+      },
+      {
+        "name": "Mizoram Kachori",
+        "diet": "veg",
+        "ingredients": [
+          "spices",
+          "wheat flour",
+          "potato"
+        ]
+      },
+      {
+        "name": "Mizoram Paratha",
+        "diet": "veg",
+        "ingredients": [
+          "rice",
+          "spices",
+          "potato"
+        ]
+      }
+    ],
+    "snack": [
+      {
+        "name": "Sanpiau",
+        "diet": "veg",
+        "ingredients": [
+          "rice porridge",
+          "ginger"
+        ]
+      },
+      {
+        "name": "Mizoram Bhel Puri",
+        "diet": "veg",
+        "ingredients": [
+          "rice",
+          "wheat flour",
+          "spices"
+        ]
+      },
+      {
+        "name": "Mizoram Samosa",
+        "diet": "veg",
+        "ingredients": [
+          "rice",
+          "spices",
+          "milk"
+        ]
+      }
+    ],
+    "main course": [
+      {
+        "name": "Vawksa Rep",
+        "diet": "non-veg",
+        "ingredients": [
+          "pork",
+          "vegetables",
+          "chilli"
+        ]
+      },
+      {
+        "name": "Mizoram Biryani",
+        "diet": "veg",
+        "ingredients": [
+          "wheat flour",
+          "milk",
+          "spices"
+        ]
+      },
+      {
+        "name": "Mizoram Avial",
+        "diet": "veg",
+        "ingredients": [
+          "milk",
+          "spices",
+          "rice"
+        ]
+      }
+    ],
+    "dessert": [
+      {
+        "name": "Sweet Rice",
+        "diet": "veg",
+        "ingredients": [
+          "rice",
+          "sugar"
+        ]
+      },
+      {
+        "name": "Mizoram Mysore Pak",
+        "diet": "veg",
+        "ingredients": [
+          "potato",
+          "spices",
+          "wheat flour"
+        ]
+      },
+      {
+        "name": "Mizoram Shrikhand",
+        "diet": "veg",
+        "ingredients": [
+          "wheat flour",
+          "rice",
+          "spices"
+        ]
+      }
+    ]
+  },
+  "arunachal pradesh": {
+    "breakfast": [
+      {
+        "name": "Rice Porridge",
+        "diet": "veg",
+        "ingredients": [
+          "rice",
+          "water"
+        ]
+      },
+      {
+        "name": "Arunachal Pradesh Bhature",
+        "diet": "veg",
+        "ingredients": [
+          "wheat flour",
+          "potato",
+          "milk"
+        ]
+      },
+      {
+        "name": "Arunachal Pradesh Upma",
+        "diet": "veg",
+        "ingredients": [
+          "milk",
+          "spices",
+          "wheat flour"
+        ]
+      }
+    ],
+    "snack": [
+      {
+        "name": "Chura Sabji",
+        "diet": "veg",
+        "ingredients": [
+          "flattened rice",
+          "vegetables"
+        ]
+      },
+      {
+        "name": "Arunachal Pradesh Pakora",
+        "diet": "veg",
+        "ingredients": [
+          "potato",
+          "spices",
+          "wheat flour"
+        ]
+      },
+      {
+        "name": "Arunachal Pradesh Vada",
+        "diet": "veg",
+        "ingredients": [
+          "milk",
+          "spices",
+          "potato"
+        ]
+      }
+    ],
+    "main course": [
+      {
+        "name": "Thukpa",
+        "diet": "non-veg",
+        "ingredients": [
+          "noodles",
+          "chicken",
+          "vegetables"
+        ]
+      },
+      {
+        "name": "Pika Pila",
+        "diet": "non-veg",
+        "ingredients": [
+          "pork",
+          "bamboo shoot",
+          "chilli"
+        ]
+      },
+      {
+        "name": "Arunachal Pradesh Fish Curry",
+        "diet": "veg",
+        "ingredients": [
+          "wheat flour",
+          "spices",
+          "milk"
+        ]
+      }
+    ],
+    "dessert": [
+      {
+        "name": "Rice Cake",
+        "diet": "veg",
+        "ingredients": [
+          "rice flour",
+          "water"
+        ]
+      },
+      {
+        "name": "Arunachal Pradesh Kheer",
+        "diet": "veg",
+        "ingredients": [
+          "spices",
+          "rice",
+          "potato"
+        ]
+      },
+      {
+        "name": "Arunachal Pradesh Payasam",
+        "diet": "veg",
+        "ingredients": [
+          "wheat flour",
+          "spices",
+          "potato"
+        ]
+      }
+    ]
+  },
+  "sikkim": {
+    "breakfast": [
+      {
+        "name": "Phagshapa Rice",
+        "diet": "veg",
+        "ingredients": [
+          "rice",
+          "vegetables"
+        ]
+      },
+      {
+        "name": "Sikkim Puttu",
+        "diet": "veg",
+        "ingredients": [
+          "rice",
+          "potato",
+          "milk"
+        ]
+      },
+      {
+        "name": "Sikkim Bhature",
+        "diet": "veg",
+        "ingredients": [
+          "wheat flour",
+          "rice",
+          "spices"
+        ]
+      }
+    ],
+    "snack": [
+      {
+        "name": "Momo",
+        "diet": "veg",
+        "ingredients": [
+          "flour",
+          "vegetables"
+        ]
+      },
+      {
+        "name": "Sikkim Bhajiya",
+        "diet": "veg",
+        "ingredients": [
+          "potato",
+          "milk",
+          "spices"
+        ]
+      },
+      {
+        "name": "Sikkim Khaman",
+        "diet": "veg",
+        "ingredients": [
+          "milk",
+          "wheat flour",
+          "potato"
+        ]
+      }
+    ],
+    "main course": [
+      {
+        "name": "Gundruk",
+        "diet": "veg",
+        "ingredients": [
+          "fermented leafy greens"
+        ]
+      },
+      {
+        "name": "Phagshapa",
+        "diet": "non-veg",
+        "ingredients": [
+          "pork",
+          "radish",
+          "chilli"
+        ]
+      },
+      {
+        "name": "Sikkim Fish Curry",
+        "diet": "veg",
+        "ingredients": [
+          "milk",
+          "spices",
+          "potato"
+        ]
+      }
+    ],
+    "dessert": [
+      {
+        "name": "Sel Roti",
+        "diet": "veg",
+        "ingredients": [
+          "rice flour",
+          "sugar",
+          "oil"
+        ]
+      },
+      {
+        "name": "Sikkim Shrikhand",
+        "diet": "veg",
+        "ingredients": [
+          "wheat flour",
+          "spices",
+          "potato"
+        ]
+      },
+      {
+        "name": "Sikkim Kheer",
+        "diet": "veg",
+        "ingredients": [
+          "spices",
+          "potato",
+          "wheat flour"
+        ]
+      }
+    ]
+  },
+  "delhi": {
+    "breakfast": [
+      {
+        "name": "Aloo Paratha",
+        "diet": "veg",
+        "ingredients": [
+          "wheat flour",
+          "potato",
+          "butter"
+        ]
+      },
+      {
+        "name": "Delhi Bhature",
+        "diet": "veg",
+        "ingredients": [
+          "milk",
+          "wheat flour",
+          "rice"
+        ]
+      },
+      {
+        "name": "Delhi Upma",
+        "diet": "veg",
+        "ingredients": [
+          "rice",
+          "potato",
+          "wheat flour"
+        ]
+      }
+    ],
+    "snack": [
+      {
+        "name": "Chaat",
+        "diet": "veg",
+        "ingredients": [
+          "potato",
+          "chickpeas",
+          "chutney"
+        ]
+      },
+      {
+        "name": "Delhi Khaman",
+        "diet": "veg",
+        "ingredients": [
+          "milk",
+          "wheat flour",
+          "potato"
+        ]
+      },
+      {
+        "name": "Delhi Bonda",
+        "diet": "veg",
+        "ingredients": [
+          "wheat flour",
+          "spices",
+          "rice"
+        ]
+      }
+    ],
+    "main course": [
+      {
+        "name": "Chole Bhature",
+        "diet": "veg",
+        "ingredients": [
+          "chickpeas",
+          "flour",
+          "spices"
+        ]
+      },
+      {
+        "name": "Butter Chicken",
+        "diet": "non-veg",
+        "ingredients": [
+          "chicken",
+          "butter",
+          "cream"
+        ]
+      },
+      {
+        "name": "Delhi Kofta Curry",
+        "diet": "veg",
+        "ingredients": [
+          "spices",
+          "rice",
+          "milk"
+        ]
+      }
+    ],
+    "dessert": [
+      {
+        "name": "Rabri Falooda",
+        "diet": "veg",
+        "ingredients": [
+          "milk",
+          "vermicelli",
+          "sugar"
+        ]
+      },
+      {
+        "name": "Delhi Mysore Pak",
+        "diet": "veg",
+        "ingredients": [
+          "milk",
+          "spices",
+          "potato"
+        ]
+      },
+      {
+        "name": "Delhi Halwa",
+        "diet": "veg",
+        "ingredients": [
+          "rice",
+          "wheat flour",
+          "potato"
+        ]
+      }
+    ]
+  },
+  "himachal pradesh": {
+    "breakfast": [
+      {
+        "name": "Siddu",
+        "diet": "veg",
+        "ingredients": [
+          "wheat flour",
+          "yeast",
+          "ghee"
+        ]
+      },
+      {
+        "name": "Himachali Poha",
+        "diet": "veg",
+        "ingredients": [
+          "wheat flour",
+          "milk",
+          "potato"
+        ]
+      },
+      {
+        "name": "Himachali Bhature",
+        "diet": "veg",
+        "ingredients": [
+          "potato",
+          "milk",
+          "spices"
+        ]
+      }
+    ],
+    "snack": [
+      {
+        "name": "Babru",
+        "diet": "veg",
+        "ingredients": [
+          "black gram",
+          "wheat flour"
+        ]
+      },
+      {
+        "name": "Himachali Pakora",
+        "diet": "veg",
+        "ingredients": [
+          "rice",
+          "potato",
+          "spices"
+        ]
+      },
+      {
+        "name": "Himachali Chaat",
+        "diet": "veg",
+        "ingredients": [
+          "wheat flour",
+          "potato",
+          "milk"
+        ]
+      }
+    ],
+    "main course": [
+      {
+        "name": "Madra",
+        "diet": "veg",
+        "ingredients": [
+          "curd",
+          "chickpeas",
+          "spices"
+        ]
+      },
+      {
+        "name": "Chha Gosht",
+        "diet": "non-veg",
+        "ingredients": [
+          "mutton",
+          "curd",
+          "spices"
+        ]
+      },
+      {
+        "name": "Himachali Avial",
+        "diet": "veg",
+        "ingredients": [
+          "rice",
+          "wheat flour",
+          "milk"
+        ]
+      }
+    ],
+    "dessert": [
+      {
+        "name": "Mittha",
+        "diet": "veg",
+        "ingredients": [
+          "rice",
+          "jaggery",
+          "dry fruits"
+        ]
+      },
+      {
+        "name": "Himachali Kheer",
+        "diet": "veg",
+        "ingredients": [
+          "potato",
+          "spices",
+          "milk"
+        ]
+      },
+      {
+        "name": "Himachali Mysore Pak",
+        "diet": "veg",
+        "ingredients": [
+          "milk",
+          "wheat flour",
+          "rice"
+        ]
+      }
+    ]
+  },
+  "jammu & kashmir": {
+    "breakfast": [
+      {
+        "name": "Girda",
+        "diet": "veg",
+        "ingredients": [
+          "wheat flour",
+          "water"
+        ]
+      },
+      {
+        "name": "Jammu & Kashmir Upma",
+        "diet": "veg",
+        "ingredients": [
+          "milk",
+          "wheat flour",
+          "rice"
+        ]
+      },
+      {
+        "name": "Jammu & Kashmir Appam",
+        "diet": "veg",
+        "ingredients": [
+          "rice",
+          "spices",
+          "wheat flour"
+        ]
+      }
+    ],
+    "snack": [
+      {
+        "name": "Kahwa",
+        "diet": "veg",
+        "ingredients": [
+          "green tea",
+          "saffron",
+          "almonds"
+        ]
+      },
+      {
+        "name": "Jammu & Kashmir Chaat",
+        "diet": "veg",
+        "ingredients": [
+          "rice",
+          "potato",
+          "spices"
+        ]
+      },
+      {
+        "name": "Jammu & Kashmir Bhel Puri",
+        "diet": "veg",
+        "ingredients": [
+          "milk",
+          "potato",
+          "wheat flour"
+        ]
+      }
+    ],
+    "main course": [
+      {
+        "name": "Dum Aloo",
+        "diet": "veg",
+        "ingredients": [
+          "potato",
+          "curd",
+          "spices"
+        ]
+      },
+      {
+        "name": "Rogan Josh",
+        "diet": "non-veg",
+        "ingredients": [
+          "mutton",
+          "yogurt",
+          "spices"
+        ]
+      },
+      {
+        "name": "Jammu & Kashmir Chicken Curry",
+        "diet": "veg",
+        "ingredients": [
+          "rice",
+          "spices",
+          "potato"
+        ]
+      }
+    ],
+    "dessert": [
+      {
+        "name": "Phirni",
+        "diet": "veg",
+        "ingredients": [
+          "rice",
+          "milk",
+          "sugar"
+        ]
+      },
+      {
+        "name": "Jammu & Kashmir Barfi",
+        "diet": "veg",
+        "ingredients": [
+          "spices",
+          "wheat flour",
+          "rice"
+        ]
+      },
+      {
+        "name": "Jammu & Kashmir Jalebi",
+        "diet": "veg",
+        "ingredients": [
+          "milk",
+          "spices",
+          "rice"
+        ]
+      }
+    ]
+  },
+  "ladakh": {
+    "breakfast": [
+      {
+        "name": "Khambir",
+        "diet": "veg",
+        "ingredients": [
+          "whole wheat flour",
+          "yeast"
+        ]
+      },
+      {
+        "name": "Ladakhi Puttu",
+        "diet": "veg",
+        "ingredients": [
+          "wheat flour",
+          "rice",
+          "milk"
+        ]
+      },
+      {
+        "name": "Ladakhi Upma",
+        "diet": "veg",
+        "ingredients": [
+          "rice",
+          "spices",
+          "potato"
+        ]
+      }
+    ],
+    "snack": [
+      {
+        "name": "Butter Tea",
+        "diet": "veg",
+        "ingredients": [
+          "tea leaves",
+          "yak butter",
+          "salt"
+        ]
+      },
+      {
+        "name": "Ladakhi Kachori",
+        "diet": "veg",
+        "ingredients": [
+          "rice",
+          "milk",
+          "potato"
+        ]
+      },
+      {
+        "name": "Ladakhi Bonda",
+        "diet": "veg",
+        "ingredients": [
+          "potato",
+          "rice",
+          "spices"
+        ]
+      }
+    ],
+    "main course": [
+      {
+        "name": "Thukpa",
+        "diet": "non-veg",
+        "ingredients": [
+          "noodles",
+          "meat",
+          "vegetables"
+        ]
+      },
+      {
+        "name": "Ladakhi Kofta Curry",
+        "diet": "veg",
+        "ingredients": [
+          "wheat flour",
+          "potato",
+          "rice"
+        ]
+      },
+      {
+        "name": "Ladakhi Pulao",
+        "diet": "veg",
+        "ingredients": [
+          "spices",
+          "wheat flour",
+          "rice"
+        ]
+      }
+    ],
+    "dessert": [
+      {
+        "name": "Skyu",
+        "diet": "veg",
+        "ingredients": [
+          "wheat dough",
+          "vegetables"
+        ]
+      },
+      {
+        "name": "Ladakhi Shrikhand",
+        "diet": "veg",
+        "ingredients": [
+          "potato",
+          "rice",
+          "milk"
+        ]
+      },
+      {
+        "name": "Ladakhi Ladoo",
+        "diet": "veg",
+        "ingredients": [
+          "potato",
+          "rice",
+          "spices"
+        ]
+      }
+    ]
+  },
+  "chandigarh": {
+    "breakfast": [
+      {
+        "name": "Paneer Paratha",
+        "diet": "veg",
+        "ingredients": [
+          "paneer",
+          "wheat flour",
+          "butter"
+        ]
+      },
+      {
+        "name": "Chandigarh Puttu",
+        "diet": "veg",
+        "ingredients": [
+          "spices",
+          "potato",
+          "milk"
+        ]
+      },
+      {
+        "name": "Chandigarh Upma",
+        "diet": "veg",
+        "ingredients": [
+          "potato",
+          "milk",
+          "rice"
+        ]
+      }
+    ],
+    "snack": [
+      {
+        "name": "Veg Sandwich",
+        "diet": "veg",
+        "ingredients": [
+          "bread",
+          "vegetables",
+          "butter"
+        ]
+      },
+      {
+        "name": "Chandigarh Kachori",
+        "diet": "veg",
+        "ingredients": [
+          "potato",
+          "rice",
+          "spices"
+        ]
+      },
+      {
+        "name": "Chandigarh Pakora",
+        "diet": "veg",
+        "ingredients": [
+          "spices",
+          "potato",
+          "rice"
+        ]
+      }
+    ],
+    "main course": [
+      {
+        "name": "Rajma Chawal",
+        "diet": "veg",
+        "ingredients": [
+          "kidney beans",
+          "rice",
+          "spices"
+        ]
+      },
+      {
+        "name": "Grilled Chicken",
+        "diet": "non-veg",
+        "ingredients": [
+          "chicken",
+          "spices"
+        ]
+      },
+      {
+        "name": "Chandigarh Avial",
+        "diet": "veg",
+        "ingredients": [
+          "spices",
+          "wheat flour",
+          "rice"
+        ]
+      }
+    ],
+    "dessert": [
+      {
+        "name": "Gulab Jamun",
+        "diet": "veg",
+        "ingredients": [
+          "milk solids",
+          "sugar syrup"
+        ]
+      },
+      {
+        "name": "Chandigarh Rasgulla",
+        "diet": "veg",
+        "ingredients": [
+          "spices",
+          "wheat flour",
+          "rice"
+        ]
+      },
+      {
+        "name": "Chandigarh Rasgulla",
+        "diet": "veg",
+        "ingredients": [
+          "potato",
+          "rice",
+          "spices"
+        ]
+      }
+    ]
+  },
+  "uttarakhand": {
+    "breakfast": [
+      {
+        "name": "Mandua Roti",
+        "diet": "veg",
+        "ingredients": [
+          "finger millet flour",
+          "water"
+        ]
+      },
+      {
+        "name": "Pahari Puttu",
+        "diet": "veg",
+        "ingredients": [
+          "potato",
+          "milk",
+          "wheat flour"
+        ]
+      },
+      {
+        "name": "Pahari Upma",
+        "diet": "veg",
+        "ingredients": [
+          "rice",
+          "milk",
+          "spices"
+        ]
+      }
+    ],
+    "snack": [
+      {
+        "name": "Singori",
+        "diet": "veg",
+        "ingredients": [
+          "khoya",
+          "banana leaf"
+        ]
+      },
+      {
+        "name": "Pahari Dhokla",
+        "diet": "veg",
+        "ingredients": [
+          "potato",
+          "milk",
+          "rice"
+        ]
+      },
+      {
+        "name": "Pahari Kachori",
+        "diet": "veg",
+        "ingredients": [
+          "spices",
+          "milk",
+          "rice"
+        ]
+      }
+    ],
+    "main course": [
+      {
+        "name": "Kafuli",
+        "diet": "veg",
+        "ingredients": [
+          "spinach",
+          "fenugreek",
+          "spices"
+        ]
+      },
+      {
+        "name": "Bhang Ki Chutney with Meat",
+        "diet": "non-veg",
+        "ingredients": [
+          "hemp seeds",
+          "mutton",
+          "spices"
+        ]
+      },
+      {
+        "name": "Pahari Pulao",
+        "diet": "veg",
+        "ingredients": [
+          "spices",
+          "rice",
+          "milk"
+        ]
+      }
+    ],
+    "dessert": [
+      {
+        "name": "Jhangora Kheer",
+        "diet": "veg",
+        "ingredients": [
+          "barnyard millet",
+          "milk",
+          "sugar"
+        ]
+      },
+      {
+        "name": "Pahari Shrikhand",
+        "diet": "veg",
+        "ingredients": [
+          "spices",
+          "rice",
+          "potato"
+        ]
+      },
+      {
+        "name": "Pahari Kheer",
+        "diet": "veg",
+        "ingredients": [
+          "wheat flour",
+          "milk",
+          "potato"
+        ]
+      }
+    ]
+  },
+  "goa": {
+    "breakfast": [
+      {
+        "name": "Pao with Vegetable Bhaji",
+        "diet": "veg",
+        "ingredients": [
+          "bread",
+          "potato",
+          "onion",
+          "tomato",
+          "spices"
+        ]
+      },
+      {
+        "name": "Goan Omelette Pao",
+        "diet": "non-veg",
+        "ingredients": [
+          "eggs",
+          "onion",
+          "green chilli",
+          "bread",
+          "oil"
+        ]
+      },
+      {
+        "name": "Goan Dosa",
+        "diet": "veg",
+        "ingredients": [
+          "milk",
+          "rice",
+          "wheat flour"
+        ]
+      }
+    ],
+    "snack": [
+      {
+        "name": "Samosa",
+        "diet": "veg",
+        "ingredients": [
+          "potato",
+          "peas",
+          "flour",
+          "spices"
+        ]
+      },
+      {
+        "name": "Rissois de Camarao",
+        "diet": "non-veg",
+        "ingredients": [
+          "prawns",
+          "flour",
+          "milk",
+          "breadcrumbs"
+        ]
+      },
+      {
+        "name": "Goan Samosa",
+        "diet": "veg",
+        "ingredients": [
+          "milk",
+          "potato",
+          "rice"
+        ]
+      }
+    ],
+    "main course": [
+      {
+        "name": "Goan Fish Curry",
+        "diet": "non-veg",
+        "ingredients": [
+          "fish",
+          "coconut",
+          "kokum",
+          "spices",
+          "coconut oil"
+        ]
+      },
+      {
+        "name": "Chicken Xacuti",
+        "diet": "non-veg",
+        "ingredients": [
+          "chicken",
+          "coconut",
+          "poppy seeds",
+          "spices"
+        ]
+      },
+      {
+        "name": "Vegetable Caldine",
+        "diet": "veg",
+        "ingredients": [
+          "mixed vegetables",
+          "coconut milk",
+          "turmeric",
+          "green chilli"
+        ]
+      }
+    ],
+    "dessert": [
+      {
+        "name": "Bebinca",
+        "diet": "veg",
+        "ingredients": [
+          "coconut milk",
+          "eggs",
+          "sugar",
+          "ghee"
+        ]
+      },
+      {
+        "name": "Dodol",
+        "diet": "veg",
+        "ingredients": [
+          "rice flour",
+          "jaggery",
+          "coconut milk"
+        ]
+      },
+      {
+        "name": "Goan Barfi",
+        "diet": "veg",
+        "ingredients": [
+          "spices",
+          "rice",
+          "potato"
+        ]
+      }
+    ]
+  }
+}

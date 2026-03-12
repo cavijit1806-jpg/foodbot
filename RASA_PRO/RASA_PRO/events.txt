@@ -1,0 +1,5 @@
+{"event": "slot", "timestamp": null, "name": "already_shown", "value": ["Chuda Dahi", "Pakhala with Saga"]}
+{"event": "slot", "timestamp": null, "name": "want_other", "value": false}
+{"event": "slot", "timestamp": null, "name": "meal_type", "value": "breakfast"}
+{"event": "slot", "timestamp": null, "name": "state", "value": "odisha"}
+{"event": "slot", "timestamp": null, "name": "diet", "value": "veg"}

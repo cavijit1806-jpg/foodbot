@@ -1,0 +1,38 @@
+language: en
+
+pipeline:
+- name: WhitespaceTokenizer
+
+- name: RegexFeaturizer
+
+- name: LexicalSyntacticFeaturizer
+
+- name: CountVectorsFeaturizer
+  analyzer: word
+  min_ngram: 1
+  max_ngram: 2
+
+- name: CountVectorsFeaturizer
+  analyzer: char_wb
+  min_ngram: 3
+  max_ngram: 5
+
+- name: DIETClassifier
+  epochs: 100
+  confidence_threshold: 0.4
+
+- name: FallbackClassifier
+  threshold: 0.4
+  ambiguity_threshold: 0.1
+
+policies:
+- name: RulePolicy
+
+- name: MemoizationPolicy
+
+- name: TEDPolicy
+  max_history: 5
+  epochs: 100
+
+assistant_id: 20251213-192609-joint-miso
+
